@@ -1,0 +1,1693 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" version="XHTML+RDFa 1.0" dir="ltr">
+<head profile="http://www.w3.org/1999/xhtml/vocab"><script type="text/javascript" src="https://web-static.archive.org/_static/js/bundle-playback.js?v=Hk4-lkW3" charset="utf-8"></script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/js/wombat.js?v=txqj7nKC" charset="utf-8"></script>
+<script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={"autoplay":"on","unmuteOverlay":"hidden","showSwfDownload":true};</script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/js/ruffle/ruffle.js"></script>
+<script type="text/javascript">
+    __wm.init("https://web.archive.org/web");
+  __wm.wombat("https://api.drupal.org/api/drupal/includes%21theme.inc/group/themeable/6","20150906124416","https://web.archive.org/","web","https://web-static.archive.org/_static/",
+	      "1441543456");
+</script>
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/banner-styles.css?v=1utQkbB3" />
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/iconochive.css?v=3PDvdIFv" />
+<!-- End Wayback Rewrite JS Include -->
+
+  <meta name="HandheldFriendly" content="true"/>
+  <meta name="viewport" content="width=device-width"/>
+  <meta name="MobileOptimized" content="width"/>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<link rel="shortcut icon" href="https://web.archive.org/web/20150906124416im_/https://api.drupal.org/misc/favicon.ico" type="image/vnd.microsoft.icon"/>
+<meta name="Generator" content="Drupal 7 (http://drupal.org)"/>
+<link href="https://web.archive.org/web/20150906124416/https://api.drupal.org/api/opensearch" title="Drupal API" rel="search" type="application/opensearchdescription+xml"/>
+  <title>Default theme implementations | theme.inc | Drupal 6 | Drupal API</title>
+  <link type="text/css" rel="stylesheet" href="https://web.archive.org/web/20150906124416cs_/https://api.drupal.org/sites/default/files/css/css_xE-rWrJf-fncB6ztZfd2huxqgxu4WO-qwma6Xer30m4.css" media="all"/>
+<link type="text/css" rel="stylesheet" href="https://web.archive.org/web/20150906124416cs_/https://api.drupal.org/sites/default/files/css/css_YM-b23Rp4y8PMZLhQmbqpYmqvZ7v-JvqYGJRGfEER14.css" media="all"/>
+<link type="text/css" rel="stylesheet" href="https://web.archive.org/web/20150906124416cs_/https://api.drupal.org/sites/default/files/css/css_Hj-L7XQcE0qfyJRECGV_H0uiR6AMwoPoTuTUbvzzim0.css" media="screen"/>
+<link type="text/css" rel="stylesheet" href="https://web.archive.org/web/20150906124416cs_/https://api.drupal.org/sites/default/files/css/css_gTKNWrRbCUTqI2X0_znoYY5UTQjZFMDWbqZVOrdZQZE.css" media="all"/>
+<link type="text/css" rel="stylesheet" href="https://web.archive.org/web/20150906124416cs_/https://api.drupal.org/sites/default/files/css/css_MnXiytJtb186Ydycnpwpw34cuUsHaKc80ey5LiQXhSY.css" media="all"/>
+<link type="text/css" rel="stylesheet" href="https://web.archive.org/web/20150906124416cs_/https://api.drupal.org/sites/default/files/css/css_oPmEq65tvG0-nqBKNO724r7nqtvVAoAYs-pPDumiurw.css" media="all"/>
+  <script type="text/javascript" src="https://web.archive.org/web/20150906124416js_/https://api.drupal.org/sites/default/files/js/js_UWQINlriydSoeSiGQxToOUdv493zEa7dpsXC1OtYlZU.js"></script>
+<script type="text/javascript" src="https://web.archive.org/web/20150906124416js_/https://api.drupal.org/sites/default/files/js/js_nT-3TqmhkiIn30tHICx1inWtvQizOLtaBPI9cbRYVJE.js"></script>
+<script type="text/javascript" src="https://web.archive.org/web/20150906124416js_/https://api.drupal.org/sites/default/files/js/js_bIMD6qvYrnOkHw38vWaxdCo6D-VeKpNOoqmOPMgR7SI.js"></script>
+<script type="text/javascript" src="https://web.archive.org/web/20150906124416js_/https://api.drupal.org/sites/default/files/js/js_X3_51L0m6AhjXv5asWTwbTIaonIA91Yyi3mgq9Fq18g.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+(function(i,s,o,g,r,a,m){i["GoogleAnalyticsObject"]=r;i[r]=i[r]||function(){(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)})(window,document,"script","//web.archive.org/web/20150906124416/https://www.google-analytics.com/analytics.js","ga");ga("create", "UA-2360451-17", {"cookieDomain":"auto"});ga("set", "anonymizeIp", true);ga("send", "pageview");
+//--><!]]>
+</script>
+<script type="text/javascript" src="https://web.archive.org/web/20150906124416js_/https://api.drupal.org/sites/default/files/js/js_hpSiWgDMbEhuj8T7bnP5FFk7-WOIiUKxTr4nlcDaENM.js"></script>
+<script type="text/javascript" src="https://web.archive.org/web/20150906124416js_/https://api.drupal.org/sites/default/files/js/js_E5cMBxqwh4Kzn-1bU7vS2_hXnBa76jEPQx51zAGieDA.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+jQuery.extend(Drupal.settings, {"basePath":"\/","pathPrefix":"","ajaxPageState":{"theme":"bluecheese","theme_token":"MJ6Vu_xFbtnBaQtJ_He1GI0wBl3xLggjSIvV6BRoiWk","js":{"misc\/jquery.js":1,"misc\/jquery.once.js":1,"misc\/drupal.js":1,"misc\/jquery.cookie.js":1,"misc\/jquery.form.js":1,"misc\/ajax.js":1,"sites\/all\/modules\/codefilter\/codefilter.js":1,"sites\/all\/modules\/drupalorg_crosssite\/js\/jquery.timeago.js":1,"sites\/all\/modules\/drupalorg_crosssite\/js\/drupalorg_crosssite.js":1,"sites\/all\/modules\/views\/js\/base.js":1,"misc\/progress.js":1,"sites\/all\/modules\/google_analytics\/googleanalytics.js":1,"sites\/all\/modules\/views\/js\/ajax_view.js":1,"0":1,"misc\/autocomplete.js":1,"sites\/all\/themes\/bluecheese\/js\/bluecheese.js":1},"css":{"modules\/system\/system.base.css":1,"modules\/system\/system.menus.css":1,"modules\/system\/system.messages.css":1,"modules\/system\/system.theme.css":1,"sites\/all\/modules\/api\/api.css":1,"sites\/all\/modules\/codefilter\/codefilter.css":1,"modules\/comment\/comment.css":1,"modules\/field\/theme\/field.css":1,"sites\/all\/modules\/logintoboggan\/logintoboggan.css":1,"modules\/node\/node.css":1,"modules\/user\/user.css":1,"sites\/all\/modules\/views\/css\/views.css":1,"sites\/all\/modules\/ctools\/css\/ctools.css":1,"sites\/all\/themes\/bluecheese\/css\/styles.css":1}},"views":{"ajax_path":"\/views\/ajax","ajaxViews":{"views_dom_id:86bbe1290fb6f44d37267032ef87fd36":{"view_name":"api_references","view_display_id":"block_related_topics","view_args":"14420","view_path":"api\/drupal\/includes!theme.inc\/group\/themeable\/6","view_base_path":null,"view_dom_id":"86bbe1290fb6f44d37267032ef87fd36","pager_element":0},"views_dom_id:d67b0e179cf86621523e719dee4aba2a":{"view_name":"api_references","view_display_id":"block_items_in_group","view_args":"19\/themeable\/function","view_path":"api\/drupal\/includes!theme.inc\/group\/themeable\/6","view_base_path":null,"view_dom_id":"d67b0e179cf86621523e719dee4aba2a","pager_element":0},"views_dom_id:2d4ae116ca1a29679285a8866a9358bc":{"view_name":"api_references","view_display_id":"block_items_in_group","view_args":"19\/themeable\/constant","view_path":"api\/drupal\/includes!theme.inc\/group\/themeable\/6","view_base_path":null,"view_dom_id":"2d4ae116ca1a29679285a8866a9358bc","pager_element":0},"views_dom_id:fc817865840e32582fc4076ff9537344":{"view_name":"api_references","view_display_id":"block_items_in_group","view_args":"19\/themeable\/global","view_path":"api\/drupal\/includes!theme.inc\/group\/themeable\/6","view_base_path":null,"view_dom_id":"fc817865840e32582fc4076ff9537344","pager_element":0},"views_dom_id:cdb8273acfbb975e7af80f29432f7b14":{"view_name":"api_references","view_display_id":"block_items_in_group","view_args":"19\/themeable\/class","view_path":"api\/drupal\/includes!theme.inc\/group\/themeable\/6","view_base_path":null,"view_dom_id":"cdb8273acfbb975e7af80f29432f7b14","pager_element":0},"views_dom_id:98f6022cbf1198d1492e1666ca92c887":{"view_name":"api_references","view_display_id":"block_items_in_group","view_args":"19\/themeable\/interface","view_path":"api\/drupal\/includes!theme.inc\/group\/themeable\/6","view_base_path":null,"view_dom_id":"98f6022cbf1198d1492e1666ca92c887","pager_element":0},"views_dom_id:8f664ed1317d0dc2fbd631967e4e12cb":{"view_name":"api_references","view_display_id":"block_items_in_group","view_args":"19\/themeable\/trait","view_path":"api\/drupal\/includes!theme.inc\/group\/themeable\/6","view_base_path":null,"view_dom_id":"8f664ed1317d0dc2fbd631967e4e12cb","pager_element":0},"views_dom_id:8ad76f40e8727a0de2c080e180c4bf98":{"view_name":"api_references","view_display_id":"block_items_in_group","view_args":"19\/themeable\/file","view_path":"api\/drupal\/includes!theme.inc\/group\/themeable\/6","view_base_path":null,"view_dom_id":"8ad76f40e8727a0de2c080e180c4bf98","pager_element":0},"views_dom_id:73f5846fc9e31b9152ca1c945dd26d22":{"view_name":"api_references","view_display_id":"block_items_in_group","view_args":"19\/themeable\/group","view_path":"api\/drupal\/includes!theme.inc\/group\/themeable\/6","view_base_path":null,"view_dom_id":"73f5846fc9e31b9152ca1c945dd26d22","pager_element":0}}},"googleanalytics":{"trackOutbound":1,"trackMailto":1,"trackDownload":1,"trackDownloadExtensions":"7z|aac|arc|arj|asf|asx|avi|bin|csv|doc(x|m)?|dot(x|m)?|exe|flv|gif|gz|gzip|hqx|jar|jpe?g|js|mp(2|3|4|e?g)|mov(ie)?|msi|msp|pdf|phps|png|ppt(x|m)?|pot(x|m)?|pps(x|m)?|ppam|sld(x|m)?|thmx|qtm?|ra(m|r)?|sea|sit|tar|tgz|torrent|txt|wav|wma|wmv|wpd|xls(x|m|b)?|xlt(x|m)|xlam|xml|z|zip"},"urlIsAjaxTrusted":{"\/api\/drupal\/includes%21theme.inc\/group\/themeable\/6":true}});
+//--><!]]>
+</script>
+</head>
+<body class="html not-front not-logged-in one-sidebar sidebar-second page-api page-api-drupal page-api-drupal-includesthemeinc page-api-drupal-includesthemeinc-group page-api-drupal-includesthemeinc-group-themeable page-api-drupal-includesthemeinc-group-themeable- page-api-drupal-includesthemeinc-group-themeable-6 drupalorg-site-api">
+  <div id="skip-link">
+    <a class="element-invisible element-focusable" href="#content">Skip to main content</a>
+    <a class="element-invisible element-focusable" href="#search-block-form">Skip to search</a>
+  </div>
+        <div id="header" class="clearfix">
+    <div id="header-screen" class="clearfix">
+      <div id="header-inner" class="container-12 clearfix">
+        <div id="nav-header" role="navigation">
+            <div class="region region-navigation">
+    <div id="block-system-main-menu" class="block block-system block-menu">
+<div class="block-inner">
+    
+  <div class="content">
+    <ul class="menu"><li class="first leaf"><a href="/web/20150906124416/https://api.drupal.org/api/drupal/6" title="Drupal 6 core">Drupal 6</a></li>
+<li class="leaf"><a href="/web/20150906124416/https://api.drupal.org/api/drupal/7" title="Drupal 7 core">Drupal 7</a></li>
+<li class="leaf"><a href="/web/20150906124416/https://api.drupal.org/api/drupal/8" title="Drupal 8 core">Drupal 8</a></li>
+<li class="leaf"><a href="/web/20150906124416/https://api.drupal.org/api/projects" title="">Other projects</a></li>
+<li class="last leaf"><a href="https://web.archive.org/web/20150906124416/http://drupal.org/documentation/develop" title="">Develop for Drupal</a></li>
+</ul>  </div>
+  </div>
+</div>
+<a href="https://web.archive.org/web/20150906124416/http://drupal.org/" class="home">◄ Go to Drupal.org</a>  </div>
+        </div> <!-- /#nav-header -->
+
+        <div id="header-content">
+          <div id="header-left">
+            <div id="header-left-inner">
+              <div id="site-name"><a href="/web/20150906124416/https://api.drupal.org/" title="Drupal API">Drupal API</a></div>
+                          </div> <!-- /#header-left-inner -->
+          </div> <!-- /#header-left -->
+
+          <div id="header-right">
+            <div id="header-right-inner" role="search">
+                          </div> <!-- /#header-right-inner -->
+          </div> <!-- /#header-right -->
+        </div> <!-- /#header-content -->
+
+        <div id="nav-masthead" role="navigation">
+          <ul><li class="homepage first"><a href="/web/20150906124416/https://api.drupal.org/">API Homepage</a></li>
+<li class="login-register last"><a href="/web/20150906124416/https://api.drupal.org/user?destination=api/drupal/includes%21theme.inc/group/themeable/6">Log in / Register</a></li>
+</ul>        </div> <!-- /#nav-masthead -->
+      </div> <!-- /#header-inner -->
+    </div>
+  </div> <!-- /#header -->
+
+  <div id="page" class="container-12 clearfix">
+    <div id="page-inner">
+
+      <div id="page-heading">
+
+                  <div id="page-title-tools" class="clearfix" role="navigation">
+
+            <div class="page-title-wrapper">
+                                                <div id="page-title" class="h2"></div>
+                                          </div>
+
+                          <div id="page-tools"></div>
+                      </div> <!-- /#page-title-tools -->
+
+          
+          <h2 class="element-invisible">You are here</h2><div class="breadcrumb"><a href="/web/20150906124416/https://api.drupal.org/api/drupal/6">Drupal 6</a> » <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/6">theme.inc</a></div>
+                      <h1 id="page-subtitle">Default theme implementations</h1>
+          
+        
+      </div> <!-- /#page-heading -->
+
+      
+              <div id="sidebar-first" role="complementary">
+          <div id="sidebar-first-region">
+                      </div> <!-- /#column-right-region-first -->
+        </div> <!-- /#column-right-first -->
+      
+      <div id="main" role="main">
+        
+        <div id="content" class="clearfix">
+                                        <div id="content-inner" class="clearfix">  <div class="region region-content">
+    <div id="block-system-main" class="block block-system">
+<div class="block-inner">
+    
+  <div class="content">
+    
+<ol id="api-alternatives"><li><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21system%21theme.api.php/group/themeable/7">7 modules/system/theme.api.php</a> themeable</li><li><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/group/themeable/4.6">4.6 includes/theme.inc</a> themeable</li><li><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/group/themeable/4.7">4.7 includes/theme.inc</a> themeable</li><li><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/group/themeable/5">5 includes/theme.inc</a> themeable</li><li><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/group/themeable/6" class="active">6 includes/theme.inc</a> themeable</li><li><a href="/web/20150906124416/https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21theme.api.php/group/themeable/8">8 core/lib/Drupal/Core/Render/theme.api.php</a> themeable</li></ol>
+<p>Functions and templates that present output to the user, and can be
+implemented by themes.</p>
+<p>Drupal&#039;s presentation layer is a pluggable system known as the theme
+layer. Each theme can take control over most of Drupal&#039;s output, and
+has complete control over the CSS.</p>
+<p>Inside Drupal, the theme layer is utilized by the use of the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/function/theme/6" title="Generates the themed output." class="local">theme</a>()
+function, which is passed the name of a component (the theme hook)
+and several arguments. For example, <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/function/theme/6" title="Generates the themed output." class="local">theme</a>(&#039;table&#039;, $header, $rows);
+Additionally, the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/function/theme/6" title="Generates the themed output." class="local">theme</a>() function can take an array of theme
+hooks, which can be used to provide &#039;fallback&#039; implementations to
+allow for more specific control of output. For example, the function:
+<a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/function/theme/6" title="Generates the themed output." class="local">theme</a>(<a href="https://web.archive.org/web/20150906124416/http://php.net/array" title="array array([mixed $... = ''])
+  Create an array" class="php-manual">array</a>(&#039;table__foo&#039;, &#039;table&#039;), $header, $rows) would look to see if
+&#039;table__foo&#039; is registered anywhere; if it is not, it would &#039;fall back&#039;
+to the generic &#039;table&#039; implementation. This can be used to attach specific
+theme functions to named objects, allowing the themer more control over
+specific types of output.</p>
+<p>As of Drupal 6, every theme hook is required to be registered by the
+module that owns it, so that Drupal can tell what to do with it and
+to make it simple for themes to identify and override the behavior
+for these calls.</p>
+<p>The theme hooks are registered via <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_theme/6" title="Register a module (or theme's) theme implementations." class="local">hook_theme</a>(), which returns an
+array of arrays with information about the hook. It describes the
+arguments the function or template will need, and provides
+defaults for the template in case they are not filled in. If the default
+implementation is a function, by convention it is named theme_HOOK().</p>
+<p>Each module should provide a default implementation for theme_hooks that
+it registers. This implementation may be either a function or a template;
+if it is a function it must be specified via <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_theme/6" title="Register a module (or theme's) theme implementations." class="local">hook_theme</a>(). By convention,
+default implementations of theme hooks are named theme_HOOK. Default
+template implementations are stored in the module directory.</p>
+<p>Drupal&#039;s default template renderer is a simple PHP parsing engine that
+includes the template and stores the output. Drupal&#039;s theme engines
+can provide alternate template engines, such as XTemplate, Smarty and
+PHPTal. The most common template engine is PHPTemplate (included with
+Drupal and implemented in <a href="/web/20150906124416/https://api.drupal.org/api/drupal/themes%21engines%21phptemplate%21phptemplate.engine/6" title="Handles integration of PHP templates with the Drupal theme system." class="local">phptemplate.engine</a>, which uses Drupal&#039;s default
+template renderer.</p>
+<p>In order to create theme-specific implementations of these hooks,
+themes can implement their own version of theme hooks, either as functions
+or templates. These implementations will be used instead of the default
+implementation. If using a pure .theme without an engine, the .theme is
+required to implement its own version of <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_theme/6" title="Register a module (or theme's) theme implementations." class="local">hook_theme</a>() to tell Drupal what
+it is implementing; themes utilizing an engine will have their well-named
+theming functions automatically registered for them. While this can vary
+based upon the theme engine, the standard set by phptemplate is that theme
+functions should be named either phptemplate_HOOK or THEMENAME_HOOK. For
+example, for Drupal&#039;s default theme (Garland) to implement the &#039;table&#039; hook,
+the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/themes%21engines%21phptemplate%21phptemplate.engine/6" title="Handles integration of PHP templates with the Drupal theme system." class="local">phptemplate.engine</a> would find phptemplate_table() or garland_table().
+The ENGINE_HOOK() syntax is preferred, as this can be used by sub-themes
+(which are themes that share code but use different stylesheets).</p>
+<p>The theme system is described and defined in <a href="/web/20150906124416/https://api.drupal.org/api/drupal/6/search/theme.inc" title="Multiple implementations exist." class="local">theme.inc</a>.</p>
+
+  <h3>See also</h3>
+  <p>
+<a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/function/theme/6" title="Generates the themed output." class="local">theme</a>()</p>
+<p><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_theme/6" title="Register a module (or theme's) theme implementations." class="local">hook_theme</a>()</p>
+
+
+<h3>File</h3>
+<p class="api-defined">
+<dl>
+   <dt>includes/<wbr><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/6">theme.inc</a>, line 1085</dt>
+  <dd>The theme system, which controls the output of Drupal.</dd>
+</dl>
+</p>
+
+<h3>Functions</h3><div class="view view-api-references view-id-api_references view-display-id-block_items_in_group view-dom-id-d67b0e179cf86621523e719dee4aba2a">
+        
+  
+  
+      <div class="view-content">
+      <table class="views-table cols-3">
+         <thead>
+      <tr>
+                  <th class="views-field views-field-title active">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/group/themeable/6?order=title&amp;sort=desc" title="sort by Name" class="active">Name<img src="https://web.archive.org/web/20150906124416im_/https://api.drupal.org/misc/arrow-desc.png" width="13" height="13" alt="sort descending" title="sort descending"/></a>          </th>
+                  <th class="views-field views-field-file-name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/group/themeable/6?order=file_name&amp;sort=asc" title="sort by Location" class="active">Location</a>          </th>
+                  <th class="views-field views-field-summary">
+            Description          </th>
+              </tr>
+    </thead>
+    <tbody>
+          <tr class="odd views-row-first">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/themes%21garland%21template.php/function/phptemplate_menu_local_tasks/6">phptemplate_menu_local_tasks</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            themes/<wbr/>garland/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/themes%21garland%21template.php/6">template.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Returns the rendered local tasks. The default implementation renders
+them as tabs. Overridden to split the secondary tasks.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21system%21system.admin.inc/function/theme_admin_block/6">theme_admin_block</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>system/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21system%21system.admin.inc/6">system.admin.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            This function formats an administrative block for display.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21system%21system.admin.inc/function/theme_admin_block_content/6">theme_admin_block_content</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>system/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21system%21system.admin.inc/6">system.admin.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            This function formats the content of an administrative block.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21system%21system.admin.inc/function/theme_admin_page/6">theme_admin_page</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>system/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21system%21system.admin.inc/6">system.admin.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            This function formats an administrative page for viewing.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21aggregator%21aggregator.module/function/theme_aggregator_block_item/6">theme_aggregator_block_item</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>aggregator/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21aggregator%21aggregator.module/6">aggregator.module</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Format an individual feed item for display in the block.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21aggregator%21aggregator.pages.inc/function/theme_aggregator_categorize_items/6">theme_aggregator_categorize_items</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>aggregator/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21aggregator%21aggregator.pages.inc/6">aggregator.pages.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme the page list form for assigning categories.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_aggregator_feed_source/6">theme_aggregator_feed_source</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21aggregator%21aggregator-feed-source.tpl.php/6" title="aggregator-feed-source.tpl.php
+Default theme implementation to present the source of the feed." class="local">aggregator-feed-source.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_aggregator_item/6">theme_aggregator_item</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21aggregator%21aggregator-item.tpl.php/6" title="aggregator-item.tpl.php
+Default theme implementation to format an individual feed item for display
+on the aggregator page." class="local">aggregator-item.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21aggregator%21aggregator.pages.inc/function/theme_aggregator_page_opml/6">theme_aggregator_page_opml</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>aggregator/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21aggregator%21aggregator.pages.inc/6">aggregator.pages.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme the OPML feed output.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21aggregator%21aggregator.pages.inc/function/theme_aggregator_page_rss/6">theme_aggregator_page_rss</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>aggregator/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21aggregator%21aggregator.pages.inc/6">aggregator.pages.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme the RSS output.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_aggregator_summary_item/6">theme_aggregator_summary_item</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21aggregator%21aggregator-summary-item.tpl.php/6" title="aggregator-summary-item.tpl.php
+Default theme implementation to present a linked feed item for summaries." class="local">aggregator-summary-item.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_aggregator_summary_items/6">theme_aggregator_summary_items</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21aggregator%21aggregator-summary-items.tpl.php/6" title="aggregator-summary-items.tpl.php
+Default theme implementation to present feeds as list items." class="local">aggregator-summary-items.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_aggregator_wrapper/6">theme_aggregator_wrapper</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21aggregator%21aggregator-wrapper.tpl.php/6" title="comment-wrapper.tpl.php
+Default theme implementation to wrap aggregator content." class="local">aggregator-wrapper.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_block/6">theme_block</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/6/search/block.tpl.php" title="Multiple implementations exist." class="local">block.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/function/theme_blocks/6">theme_blocks</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/6">theme.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Return a set of blocks available for the current user.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_block_admin_display_form/6">theme_block_admin_display_form</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21block%21block-admin-display-form.tpl.php/6" title="block-admin-display-form.tpl.php
+Default theme implementation to configure blocks." class="local">block-admin-display-form.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21book%21book.admin.inc/function/theme_book_admin_table/6">theme_book_admin_table</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>book/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21book%21book.admin.inc/6">book.admin.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme function for the book administration page form.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_book_all_books_block/6">theme_book_all_books_block</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21book%21book-all-books-block.tpl.php/6" title="book-all-books-block.tpl.php
+Default theme implementation for rendering book outlines within a block.
+This template is used only when the block is configured to &quot;show block on
+all pages&quot; which presents Multiple independent books on all pages." class="local">book-all-books-block.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_book_export_html/6">theme_book_export_html</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21book%21book-export-html.tpl.php/6" title="book-export-html.tpl.php
+Default theme implementation for printed version of book outline." class="local">book-export-html.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_book_navigation/6">theme_book_navigation</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21book%21book-navigation.tpl.php/6" title="book-navigation.tpl.php
+Default theme implementation to navigate books. Presented under nodes that
+are a part of book outlines." class="local">book-navigation.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_book_node_export_html/6">theme_book_node_export_html</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21book%21book-node-export-html.tpl.php/6" title="book-node-export-html.tpl.php
+Default theme implementation for rendering a single node in a printer
+friendly outline." class="local">book-node-export-html.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21book%21book.module/function/theme_book_title_link/6">theme_book_title_link</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>book/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21book%21book.module/6">book.module</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Generate the HTML output for a link to a book title when used as a block title.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/function/theme_box/6">theme_box</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/6">theme.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Return a themed box.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/function/theme_breadcrumb/6">theme_breadcrumb</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/6">theme.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Return a themed breadcrumb trail.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/function/theme_button/6">theme_button</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/6">form.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme a form button.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/function/theme_checkbox/6">theme_checkbox</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/6">form.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Format a checkbox.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/function/theme_checkboxes/6">theme_checkboxes</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/6">form.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Format a set of checkboxes.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/function/theme_closure/6">theme_closure</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/6">theme.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Execute <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_footer/6" title="Insert closing HTML." class="local">hook_footer</a>() which is run at the end of the page right before the
+close of the body tag.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21color%21color.module/function/theme_color_scheme_form/6">theme_color_scheme_form</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>color/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21color%21color.module/6">color.module</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme color form.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_comment/6">theme_comment</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/6/search/comment.tpl.php" title="Multiple implementations exist." class="local">comment.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21comment%21comment.admin.inc/function/theme_comment_admin_overview/6">theme_comment_admin_overview</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>comment/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21comment%21comment.admin.inc/6">comment.admin.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme the comment admin form.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21comment%21comment.module/function/theme_comment_block/6">theme_comment_block</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>comment/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21comment%21comment.module/6">comment.module</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Returns a formatted list of recent comments to be displayed in the comment block.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21comment%21comment.module/function/theme_comment_controls/6">theme_comment_controls</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>comment/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21comment%21comment.module/6">comment.module</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme comment controls box where the user can change the default display mode and display order of comments.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21comment%21comment.module/function/theme_comment_flat_collapsed/6">theme_comment_flat_collapsed</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>comment/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21comment%21comment.module/6">comment.module</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme comment flat collapsed view.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21comment%21comment.module/function/theme_comment_flat_expanded/6">theme_comment_flat_expanded</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>comment/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21comment%21comment.module/6">comment.module</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme comment flat expanded view.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_comment_folded/6">theme_comment_folded</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21comment%21comment-folded.tpl.php/6" title="comment-folded.tpl.php
+Default theme implementation for folded comments." class="local">comment-folded.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21comment%21comment.module/function/theme_comment_post_forbidden/6">theme_comment_post_forbidden</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>comment/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21comment%21comment.module/6">comment.module</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme a &quot;you can&#039;t post comments&quot; notice.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21comment%21comment.module/function/theme_comment_submitted/6">theme_comment_submitted</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>comment/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21comment%21comment.module/6">comment.module</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme a &quot;Submitted by ...&quot; notice.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21comment%21comment.module/function/theme_comment_thread_collapsed/6">theme_comment_thread_collapsed</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>comment/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21comment%21comment.module/6">comment.module</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme comment thread collapsed view.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21comment%21comment.module/function/theme_comment_thread_expanded/6">theme_comment_thread_expanded</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>comment/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21comment%21comment.module/6">comment.module</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme comment thread expanded view.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21comment%21comment.module/function/theme_comment_view/6">theme_comment_view</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>comment/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21comment%21comment.module/6">comment.module</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Themes a single comment and related items.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_comment_wrapper/6">theme_comment_wrapper</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21comment%21comment-wrapper.tpl.php/6" title="comment-wrapper.tpl.php
+Default theme implementation to wrap comments." class="local">comment-wrapper.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/function/theme_date/6">theme_date</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/6">form.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Format a date selection element.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21dblog%21dblog.module/function/theme_dblog_filters/6">theme_dblog_filters</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>dblog/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21dblog%21dblog.module/6">dblog.module</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme dblog administration filter selector.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/function/theme_feed_icon/6">theme_feed_icon</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/6">theme.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Return code that emits an feed icon.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/function/theme_fieldset/6">theme_fieldset</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/6">form.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Format a group of form items.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/function/theme_file/6">theme_file</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/6">form.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Format a file upload field.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21filter%21filter.admin.inc/function/theme_filter_admin_order/6">theme_filter_admin_order</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>filter/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21filter%21filter.admin.inc/6">filter.admin.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme filter order configuration form.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21filter%21filter.admin.inc/function/theme_filter_admin_overview/6">theme_filter_admin_overview</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>filter/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21filter%21filter.admin.inc/6">filter.admin.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme the admin overview form.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21filter%21filter.pages.inc/function/theme_filter_tips/6">theme_filter_tips</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>filter/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21filter%21filter.pages.inc/6">filter.pages.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Format a set of filter tips.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21filter%21filter.module/function/theme_filter_tips_more_info/6">theme_filter_tips_more_info</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>filter/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21filter%21filter.module/6">filter.module</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Format a link to the more extensive filter tips.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/function/theme_form/6">theme_form</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/6">form.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Format a form.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/function/theme_form_element/6">theme_form_element</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/6">form.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Return a themed form element.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_forums/6">theme_forums</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21forum%21forums.tpl.php/6" title="forums.tpl.php
+Default theme implementation to display a forum which may contain forum
+containers as well as forum topics." class="local">forums.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_forum_icon/6">theme_forum_icon</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21forum%21forum-icon.tpl.php/6" title="forum-icon.tpl.php
+Display an appropriate icon for a forum post." class="local">forum-icon.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_forum_list/6">theme_forum_list</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21forum%21forum-list.tpl.php/6" title="forum-list.tpl.php
+Default theme implementation to display a list of forums and containers." class="local">forum-list.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_forum_submitted/6">theme_forum_submitted</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21forum%21forum-submitted.tpl.php/6" title="forum-submitted.tpl.php
+Default theme implementation to format a simple string indicated when and
+by whom a topic was submitted." class="local">forum-submitted.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_forum_topic_list/6">theme_forum_topic_list</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21forum%21forum-topic-list.tpl.php/6" title="forum-topic-list.tpl.php
+Theme implementation to display a list of forum topics." class="local">forum-topic-list.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_forum_topic_navigation/6">theme_forum_topic_navigation</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21forum%21forum-topic-navigation.tpl.php/6" title="forum-topic-navigation.tpl.php
+Default theme implementation to display the topic navigation string at the
+bottom of all forum topics." class="local">forum-topic-navigation.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/function/theme_help/6">theme_help</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/6">theme.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Return a themed help message.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/function/theme_hidden/6">theme_hidden</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/6">form.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Format a hidden form field.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/function/theme_image/6">theme_image</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/6">theme.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Return a themed image.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/function/theme_image_button/6">theme_image_button</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/6">form.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme a form image button.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/function/theme_indentation/6">theme_indentation</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/6">theme.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Create a standard indentation div. Used for drag and drop tables.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/function/theme_item/6">theme_item</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/6">form.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Format a form item.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/function/theme_item_list/6">theme_item_list</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/6">theme.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Return a themed list of items.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/function/theme_links/6">theme_links</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/6">theme.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Returns HTML for a set of links.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21locale.inc/function/theme_locale_languages_overview_form/6">theme_locale_languages_overview_form</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21locale.inc/6">locale.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme the language overview form.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_maintenance_page/6">theme_maintenance_page</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/6/search/maintenance-page.tpl.php" title="Multiple implementations exist." class="local">maintenance-page.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/function/theme_mark/6">theme_mark</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/6">theme.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Return a themed marker, useful for marking new or updated
+content.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21menu.inc/function/theme_menu_item/6">theme_menu_item</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21menu.inc/6">menu.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Generate the HTML output for a menu item and submenu.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21menu.inc/function/theme_menu_item_link/6">theme_menu_item_link</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21menu.inc/6">menu.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Generate the HTML output for a single menu link.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21menu.inc/function/theme_menu_local_task/6">theme_menu_local_task</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21menu.inc/6">menu.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Generate the HTML output for a single local task link.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21menu.inc/function/theme_menu_local_tasks/6">theme_menu_local_tasks</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21menu.inc/6">menu.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Returns the rendered local tasks. The default implementation renders them as tabs.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21menu%21menu.admin.inc/function/theme_menu_overview_form/6">theme_menu_overview_form</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>menu/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21menu%21menu.admin.inc/6">menu.admin.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme the menu overview form into a table.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21menu.inc/function/theme_menu_tree/6">theme_menu_tree</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21menu.inc/6">menu.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Generate the HTML output for a menu tree          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/function/theme_more_help_link/6">theme_more_help_link</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/6">theme.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Returns code that emits the &#039;more help&#039;-link.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/function/theme_more_link/6">theme_more_link</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/6">theme.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Returns code that emits the &#039;more&#039; link used on blocks.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_node/6">theme_node</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/6/search/node.tpl.php" title="Multiple implementations exist." class="local">node.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21node%21node.pages.inc/function/theme_node_add_list/6">theme_node_add_list</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>node/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21node%21node.pages.inc/6">node.pages.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Display the list of available node types for node creation.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21node%21node.admin.inc/function/theme_node_admin_nodes/6">theme_node_admin_nodes</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>node/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21node%21node.admin.inc/6">node.admin.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme node administration overview.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21node%21node.admin.inc/function/theme_node_filters/6">theme_node_filters</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>node/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21node%21node.admin.inc/6">node.admin.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme node administration filter selector.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21node%21node.admin.inc/function/theme_node_filter_form/6">theme_node_filter_form</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>node/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21node%21node.admin.inc/6">node.admin.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme node administration filter form.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21node%21node.pages.inc/function/theme_node_form/6">theme_node_form</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>node/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21node%21node.pages.inc/6">node.pages.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Present a node submission form.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21node%21node.module/function/theme_node_list/6">theme_node_list</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>node/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21node%21node.module/6">node.module</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Format a listing of links to nodes.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21node%21node.module/function/theme_node_log_message/6">theme_node_log_message</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>node/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21node%21node.module/6">node.module</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme a log message.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21node%21node.pages.inc/function/theme_node_preview/6">theme_node_preview</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>node/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21node%21node.pages.inc/6">node.pages.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Display a node preview for display during node creation and editing.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21node%21node.module/function/theme_node_search_admin/6">theme_node_search_admin</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>node/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21node%21node.module/6">node.module</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme the content ranking part of the search settings admin page.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21node%21node.module/function/theme_node_submitted/6">theme_node_submitted</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>node/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21node%21node.module/6">node.module</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Format the &quot;Submitted by username on date/time&quot; for each node          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_page/6">theme_page</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/6/search/page.tpl.php" title="Multiple implementations exist." class="local">page.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21pager.inc/function/theme_pager/6">theme_pager</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21pager.inc/6">pager.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Returns HTML for a query pager.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21pager.inc/function/theme_pager_first/6">theme_pager_first</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21pager.inc/6">pager.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Returns HTML for a &quot;first page&quot; link.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21pager.inc/function/theme_pager_last/6">theme_pager_last</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21pager.inc/6">pager.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Returns HTML for a &quot;last page&quot; link.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21pager.inc/function/theme_pager_link/6">theme_pager_link</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21pager.inc/6">pager.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Returns HTML for a link to a specific query result page.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21pager.inc/function/theme_pager_next/6">theme_pager_next</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21pager.inc/6">pager.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Returns HTML for a &quot;next page&quot; link.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21pager.inc/function/theme_pager_previous/6">theme_pager_previous</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21pager.inc/6">pager.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Returns HTML for a &quot;previous page&quot; link.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/function/theme_password/6">theme_password</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/6">form.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Format a password field.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/function/theme_password_confirm/6">theme_password_confirm</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/6">form.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Format a password_confirm item.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/function/theme_placeholder/6">theme_placeholder</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/6">theme.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Formats text for emphasized display in a placeholder inside a sentence.
+Used automatically by <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21common.inc/function/t/6" title="Translate strings to the page language or a given language." class="local">t</a>().          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_poll_bar/6">theme_poll_bar</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21poll%21poll-bar.tpl.php/6" title="poll-bar.tpl.php
+Display the bar for a single choice in a poll" class="local">poll-bar.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_poll_bar_block/6">theme_poll_bar_block</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21poll%21poll-bar-block.tpl.php/6" title="poll-bar-block.tpl.php
+Display the bar for a single choice in a poll" class="local">poll-bar-block.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21poll%21poll.module/function/theme_poll_choices/6">theme_poll_choices</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>poll/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21poll%21poll.module/6">poll.module</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme the admin poll form for choices.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_poll_results/6">theme_poll_results</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21poll%21poll-results.tpl.php/6" title="poll-results-block.tpl.php
+Display the poll results in a block." class="local">poll-results.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_poll_results_block/6">theme_poll_results_block</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21poll%21poll-results-block.tpl.php/6" title="poll-results-block.tpl.php
+Display the poll results in a block." class="local">poll-results-block.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_poll_vote/6">theme_poll_vote</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21poll%21poll-vote.tpl.php/6" title="poll-vote.tpl.php
+Voting form for a poll." class="local">poll-vote.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21profile%21profile.admin.inc/function/theme_profile_admin_overview/6">theme_profile_admin_overview</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>profile/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21profile%21profile.admin.inc/6">profile.admin.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme the profile field overview into a drag and drop enabled table.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_profile_block/6">theme_profile_block</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21profile%21profile-block.tpl.php/6" title="profile-block.tpl.php
+Default theme implementation for displaying a users profile within a
+block. It only shows in relation to a node displayed as a full page." class="local">profile-block.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_profile_listing/6">theme_profile_listing</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21profile%21profile-listing.tpl.php/6" title="profile-listing.tpl.php
+Default theme implementation for displaying a user and their profile data
+for member listing pages." class="local">profile-listing.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_profile_wrapper/6">theme_profile_wrapper</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21profile%21profile-wrapper.tpl.php/6" title="profile-wrapper.tpl.php
+Default theme implementation for wrapping member listings and their
+profiles." class="local">profile-wrapper.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/function/theme_progress_bar/6">theme_progress_bar</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/6">theme.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Return a themed progress bar.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/function/theme_radio/6">theme_radio</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/6">form.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Format a radio button.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/function/theme_radios/6">theme_radios</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/6">form.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Format a set of radio buttons.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_search_block_form/6">theme_search_block_form</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21search%21search-block-form.tpl.php/6" title="search-block-form.tpl.php
+Default theme implementation for displaying a search form within a block region." class="local">search-block-form.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_search_result/6">theme_search_result</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21search%21search-result.tpl.php/6" title="search-result.tpl.php
+Default theme implementation for displaying a single search result." class="local">search-result.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_search_results/6">theme_search_results</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21search%21search-results.tpl.php/6" title="search-results.tpl.php
+Default theme implementation for displaying search results." class="local">search-results.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_search_theme_form/6">theme_search_theme_form</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21search%21search-theme-form.tpl.php/6" title="search-theme-form.tpl.php
+Default theme implementation for displaying a search form directly into the
+theme layout. Not to be confused with the search block or the search page." class="local">search-theme-form.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/function/theme_select/6">theme_select</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/6">form.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Format a dropdown menu or scrolling selection box.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/function/theme_status_messages/6">theme_status_messages</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/6">theme.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Return a themed set of status and/or error messages. The messages are grouped
+by type.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21system%21system.admin.inc/function/theme_status_report/6">theme_status_report</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>system/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21system%21system.admin.inc/6">system.admin.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme requirements status report.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/function/theme_submenu/6">theme_submenu</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/6">theme.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Return a themed submenu, typically displayed under the tabs.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/function/theme_submit/6">theme_submit</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/6">form.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme a form submit button.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21syslog%21syslog.module/function/theme_syslog_format/6">theme_syslog_format</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>syslog/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21syslog%21syslog.module/6">syslog.module</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Format a system log entry.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21system%21system.admin.inc/function/theme_system_admin_by_module/6">theme_system_admin_by_module</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>system/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21system%21system.admin.inc/6">system.admin.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme output of the dashboard page.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21system%21system.admin.inc/function/theme_system_modules/6">theme_system_modules</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>system/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21system%21system.admin.inc/6">system.admin.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme callback for the modules form.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21system%21system.admin.inc/function/theme_system_modules_uninstall/6">theme_system_modules_uninstall</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>system/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21system%21system.admin.inc/6">system.admin.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Themes a table of currently disabled modules.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21system%21system.module/function/theme_system_powered_by/6">theme_system_powered_by</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>system/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21system%21system.module/6">system.module</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Format the Powered by Drupal text.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21system%21system.admin.inc/function/theme_system_themes_form/6">theme_system_themes_form</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>system/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21system%21system.admin.inc/6">system.admin.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme function for the system themes form.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21system%21system.admin.inc/function/theme_system_theme_select_form/6">theme_system_theme_select_form</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>system/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21system%21system.admin.inc/6">system.admin.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme the theme select form.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/function/theme_table/6">theme_table</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/6">theme.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Return a themed table.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/function/theme_tablesort_indicator/6">theme_tablesort_indicator</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/6">theme.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Return a themed sort icon.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/function/theme_table_select_header_cell/6">theme_table_select_header_cell</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/6">theme.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Returns a header cell for tables that have a select all functionality.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.maintenance.inc/function/theme_task_list/6">theme_task_list</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.maintenance.inc/6">theme.maintenance.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Return a themed list of maintenance tasks to perform.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21taxonomy%21taxonomy.admin.inc/function/theme_taxonomy_overview_terms/6">theme_taxonomy_overview_terms</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>taxonomy/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21taxonomy%21taxonomy.admin.inc/6">taxonomy.admin.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme the terms overview as a sortable list of terms.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21taxonomy%21taxonomy.admin.inc/function/theme_taxonomy_overview_vocabularies/6">theme_taxonomy_overview_vocabularies</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>taxonomy/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21taxonomy%21taxonomy.admin.inc/6">taxonomy.admin.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme the vocabulary overview as a sortable list of vocabularies.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21taxonomy%21taxonomy.pages.inc/function/theme_taxonomy_term_page/6">theme_taxonomy_term_page</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>taxonomy/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21taxonomy%21taxonomy.pages.inc/6">taxonomy.pages.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Render a taxonomy term page HTML output.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21taxonomy%21taxonomy.module/function/theme_taxonomy_term_select/6">theme_taxonomy_term_select</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>taxonomy/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21taxonomy%21taxonomy.module/6">taxonomy.module</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Format the selection field for choosing terms
+(by deafult the default selection field is used).          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/function/theme_textarea/6">theme_textarea</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/6">form.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Format a textarea.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/function/theme_textfield/6">theme_textfield</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/6">form.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Format a textfield.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/function/theme_token/6">theme_token</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21form.inc/6">form.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Format a form token.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21trigger%21trigger.admin.inc/function/theme_trigger_display/6">theme_trigger_display</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>trigger/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21trigger%21trigger.admin.inc/6">trigger.admin.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Display actions assigned to this hook-op combination in a table.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21update%21update.report.inc/function/theme_update_report/6">theme_update_report</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>update/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21update%21update.report.inc/6">update.report.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme project status report.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21update%21update.report.inc/function/theme_update_version/6">theme_update_version</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>update/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21update%21update.report.inc/6">update.report.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme the version display of a project.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21upload%21upload.module/function/theme_upload_attachments/6">theme_upload_attachments</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>upload/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21upload%21upload.module/6">upload.module</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Displays file attachments in table          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21upload%21upload.module/function/theme_upload_form_current/6">theme_upload_form_current</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>upload/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21upload%21upload.module/6">upload.module</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme the attachments list.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21upload%21upload.module/function/theme_upload_form_new/6">theme_upload_form_new</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>upload/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21upload%21upload.module/6">upload.module</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme the attachment form.
+Note: required to output prefix/suffix.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/function/theme_username/6">theme_username</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/6">theme.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Format a username.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21user%21user.admin.inc/function/theme_user_admin_account/6">theme_user_admin_account</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>user/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21user%21user.admin.inc/6">user.admin.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme user administration overview.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21user%21user.admin.inc/function/theme_user_admin_new_role/6">theme_user_admin_new_role</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>user/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21user%21user.admin.inc/6">user.admin.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme the new-role form.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21user%21user.admin.inc/function/theme_user_admin_perm/6">theme_user_admin_perm</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>user/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21user%21user.admin.inc/6">user.admin.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme the administer permissions page.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21user%21user.admin.inc/function/theme_user_filters/6">theme_user_filters</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>user/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21user%21user.admin.inc/6">user.admin.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme user administration filter selector.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21user%21user.admin.inc/function/theme_user_filter_form/6">theme_user_filter_form</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>user/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21user%21user.admin.inc/6">user.admin.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme user administration filter form.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21user%21user.module/function/theme_user_list/6">theme_user_list</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>user/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21user%21user.module/6">user.module</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Make a list of users.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_user_picture/6">theme_user_picture</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21user%21user-picture.tpl.php/6" title="user-picture.tpl.php
+Default theme implementation to present an picture configured for the
+user's account." class="local">user-picture.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_user_profile/6">theme_user_profile</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21user%21user-profile.tpl.php/6" title="user-profile.tpl.php
+Default theme implementation to present all user profile data." class="local">user-profile.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_user_profile_category/6">theme_user_profile_category</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21user%21user-profile-category.tpl.php/6" title="user-profile-category.tpl.php
+Default theme implementation to present profile categories (groups of
+profile items)." class="local">user-profile-category.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="even">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/function/theme_user_profile_item/6">theme_user_profile_item</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/developer%21theme.php/6">theme.php</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Implemented using the <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21user%21user-profile-item.tpl.php/6" title="user-profile-item.tpl.php
+Default theme implementation to present profile items (values from user
+account profile fields or modules)." class="local">user-profile-item.tpl.php</a> template.          </td>
+              </tr>
+          <tr class="odd">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21user%21user.module/function/theme_user_signature/6">theme_user_signature</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            modules/<wbr/>user/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/modules%21user%21user.module/6">user.module</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Theme output of user signature.          </td>
+              </tr>
+          <tr class="even views-row-last">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/function/theme_xml_icon/6">theme_xml_icon</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/6">theme.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            Return code that emits an XML icon.          </td>
+              </tr>
+      </tbody>
+</table>
+    </div>
+  
+  
+  
+  
+  
+  
+</div><h3>Files</h3><div class="view view-api-references view-id-api_references view-display-id-block_items_in_group view-dom-id-8ad76f40e8727a0de2c080e180c4bf98">
+        
+  
+  
+      <div class="view-content">
+      <table class="views-table cols-3">
+         <thead>
+      <tr>
+                  <th class="views-field views-field-title active">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/group/themeable/6?order=title&amp;sort=desc" title="sort by Name" class="active">Name<img src="https://web.archive.org/web/20150906124416im_/https://api.drupal.org/misc/arrow-desc.png" width="13" height="13" alt="sort descending" title="sort descending"/></a>          </th>
+                  <th class="views-field views-field-file-name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/group/themeable/6?order=file_name&amp;sort=asc" title="sort by Location" class="active">Location</a>          </th>
+                  <th class="views-field views-field-summary">
+            Description          </th>
+              </tr>
+    </thead>
+    <tbody>
+          <tr class="odd views-row-first views-row-last">
+                  <td class="views-field views-field-title active" data-th="Name">
+            <a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/6">theme.inc</a>          </td>
+                  <td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/6">theme.inc</a>          </td>
+                  <td class="views-field views-field-summary" data-th="Description">
+            The theme system, which controls the output of Drupal.          </td>
+              </tr>
+      </tbody>
+</table>
+    </div>
+  
+  
+  
+  
+  
+  
+</div>  </div>
+  </div>
+</div>
+  </div>
+</div>
+                  </div> <!-- /#content -->
+
+      </div> <!-- /#column-left -->
+
+              <div id="aside" role="complementary">
+          <div id="aside-region">
+              <div class="region region-sidebar-second">
+    <div id="search" class="block block-api">
+<div class="block-inner">
+    <h2>Search Drupal 6</h2>
+  
+  <div class="content">
+    <form class="api-search-form" action="/web/20150906124416/https://api.drupal.org/api/drupal/includes%21theme.inc/group/themeable/6" method="post" id="api-search-form" accept-charset="UTF-8"><div><div class="form-item form-type-textfield form-item-search">
+  <label for="edit-search">Function, file, or topic <span class="form-required" title="This field is required.">*</span></label>
+ <input class="api-search-keywords form-text required form-autocomplete" type="text" id="edit-search" name="search" value="" size="60" maxlength="128"/><input type="hidden" id="edit-search-autocomplete" value="https://api.drupal.org/?q=api/search/autocomplete/19" disabled="disabled" class="autocomplete"/>
+<div class="description">Partial match search is supported</div>
+</div>
+<input type="submit" id="edit-submit" name="op" value="Search" class="form-submit"/><input type="hidden" name="form_build_id" value="form-O4kdFMa0bpuBK9OGri7TVk5hFJk13KH-pJYF6vMORgg"/>
+<input type="hidden" name="form_id" value="api_search_form"/>
+</div></form>  </div>
+  </div>
+</div>
+<div id="block-api-navigation" class="block block-api">
+<div class="block-inner">
+    <h2>API Navigation</h2>
+  
+  <div class="content">
+    <div class="item-list"><ul><li class="first"><a href="/web/20150906124416/https://api.drupal.org/api/drupal/6">Drupal 6</a></li>
+<li><a href="/web/20150906124416/https://api.drupal.org/api/drupal/groups/6">Topics</a></li>
+<li><a href="/web/20150906124416/https://api.drupal.org/api/drupal/classes/6">Classes</a></li>
+<li><a href="/web/20150906124416/https://api.drupal.org/api/drupal/functions/6">Functions</a></li>
+<li><a href="/web/20150906124416/https://api.drupal.org/api/drupal/files/6">Files</a></li>
+<li><a href="/web/20150906124416/https://api.drupal.org/api/drupal/constants/6">Constants</a></li>
+<li class="last"><a href="/web/20150906124416/https://api.drupal.org/api/drupal/globals/6">Globals</a></li>
+</ul></div>  </div>
+  </div>
+</div>
+  </div>
+          </div> <!-- /#column-right-region -->
+        </div> <!-- /#column-right -->
+      
+          </div> <!-- /#page-inner -->
+  </div> <!-- /#page -->
+
+  <div id="footer" role="contentinfo">
+    <div id="footer-inner" class="container-12 clearfix">
+              <div id="footer-region">
+          <div id="footer-region-inner" class="clearfix">
+              <div class="region region-footer">
+    <div class="doormat clearfix"><h4 class="element-invisible">News Items</h4><ul class="drupal-news"><li class="0 first"><a href="https://web.archive.org/web/20150906124416/https://www.drupal.org/news">Drupal News</a></li>
+<li class="1"><a href="https://web.archive.org/web/20150906124416/https://www.drupal.org/planet" title="News from Drupal community members">Planet Drupal</a></li>
+<li class="2"><a href="https://web.archive.org/web/20150906124416/https://association.drupal.org/news" title="News from association.drupal.org">Association News</a></li>
+<li class="3"><a href="https://web.archive.org/web/20150906124416/https://www.drupal.org/social-media" title="Drupal on social media">Social Media Directory</a></li>
+<li class="4"><a href="https://web.archive.org/web/20150906124416/https://www.drupal.org/security" title="Advisories from the security team">Security Announcements</a></li>
+<li class="5 last"><a href="https://web.archive.org/web/20150906124416/https://jobs.drupal.org/" title="Drupal Jobs">Jobs</a></li>
+</ul><h4 class="element-invisible">Our Community</h4><ul class="community"><li class="0 first"><a href="https://web.archive.org/web/20150906124416/https://drupal.org/community">Community</a></li>
+<li class="1"><a href="https://web.archive.org/web/20150906124416/https://drupal.org/getting-involved" title="Learn how to contribute to the Drupal project">Getting Involved</a></li>
+<li class="2"><span><a href="https://web.archive.org/web/20150906124416/https://drupal.org/drupal-services" title="People and organizations offering Drupal services">Services</a>, <a href="https://web.archive.org/web/20150906124416/https://drupal.org/training" title="People and organizations offering Drupal training">Training</a> &amp; <a href="https://web.archive.org/web/20150906124416/https://drupal.org/hosting" title="Organizations offering Drupal hosting">Hosting</a></span></li>
+<li class="3"><a href="https://web.archive.org/web/20150906124416/https://groups.drupal.org/groups" title="groups.drupal.org">Groups &amp; Meetups</a></li>
+<li class="4"><a href="https://web.archive.org/web/20150906124416/https://drupal.org/drupalcon" title="Upcoming and past DrupalCons">DrupalCon</a></li>
+<li class="5 last"><a href="https://web.archive.org/web/20150906124416/https://drupal.org/dcoc" title="Drupal Code of Conduct">Code of Conduct</a></li>
+</ul><h4 class="element-invisible">Online Documentation</h4><ul class="get-started"><li class="0 first"><a href="https://web.archive.org/web/20150906124416/https://drupal.org/start">Get Started</a></li>
+<li class="1"><a href="https://web.archive.org/web/20150906124416/https://drupal.org/documentation" title="Guidebooks and documentation for working with Drupal">Documentation Home</a></li>
+<li class="2"><a href="https://web.archive.org/web/20150906124416/https://drupal.org/documentation/install" title="Guide for installing Drupal">Installation Guide</a></li>
+<li class="3"><a href="https://web.archive.org/web/20150906124416/https://drupal.org/documentation/build" title="Guide for building and extending Drupal sites">Site Building Guide</a></li>
+<li class="4"><a href="https://web.archive.org/web/20150906124416/https://drupal.org/support" title="Drupal support options">Support</a></li>
+<li class="5 last"><a href="https://web.archive.org/web/20150906124416/https://api.drupal.org/" title="Drupal API Reference">api.drupal.org</a></li>
+</ul><h4 class="element-invisible">Drupal Code Base</h4><ul class="download-extend"><li class="0 first"><a href="https://web.archive.org/web/20150906124416/https://drupal.org/download">Download &amp; Extend</a></li>
+<li class="1"><a href="https://web.archive.org/web/20150906124416/https://drupal.org/project/drupal" title="Download the latest version of the Drupal software">Drupal Core</a></li>
+<li class="2"><a href="https://web.archive.org/web/20150906124416/https://drupal.org/project/project_module" title="Download add-on features and functionality">Modules</a></li>
+<li class="3"><a href="https://web.archive.org/web/20150906124416/https://drupal.org/project/project_theme" title="Download pre-designed styles for Drupal">Themes</a></li>
+<li class="4 last"><a href="https://web.archive.org/web/20150906124416/https://drupal.org/project/project_distribution" title="Download a pre-packaged Drupal site">Distributions</a></li>
+</ul><h4 class="element-invisible">Governance of Community</h4><ul class="about"><li class="0 first"><a href="https://web.archive.org/web/20150906124416/https://drupal.org/about">About</a></li>
+<li class="1"><a href="https://web.archive.org/web/20150906124416/https://drupal.org/about/accessibility" title="Our committment to accessibility">Web accessibility</a></li>
+<li class="2"><a href="https://web.archive.org/web/20150906124416/https://association.drupal.org/about" title="About the Drupal Association">The Drupal Association</a></li>
+<li class="3"><a href="https://web.archive.org/web/20150906124416/https://drupal.org/about-drupalorg" title="About Drupal.org">About Drupal.org</a></li>
+<li class="4"><a href="https://web.archive.org/web/20150906124416/https://drupal.org/terms" title="Drupal.org Terms of Service">Terms of Service</a></li>
+<li class="5 last"><a href="https://web.archive.org/web/20150906124416/https://drupal.org/privacy" title="Drupal.org Privacy Policy">Privacy Policy</a></li>
+</ul></div><div id="block-block-3" class="block block-block">
+<div class="block-inner">
+    
+  <div class="content">
+    <p>All source code and documentation on this site is released under the terms of the <a href="https://web.archive.org/web/20150906124416/http://api.drupal.org/api/file/LICENSE.txt">GNU General Public License, version 2 and later</a>. <a href="https://web.archive.org/web/20150906124416/http://drupal.org/">Drupal</a> is a <a href="https://web.archive.org/web/20150906124416/http://drupal.com/trademark">registered trademark</a> of <a href="https://web.archive.org/web/20150906124416/http://buytaert.net/">Dries Buytaert</a>.</p>
+  </div>
+  </div>
+</div>
+  </div>
+          </div> <!-- /#footer-region-inner -->
+        </div> <!-- /#footer-region -->
+          </div> <!-- /#footer-inner -->
+  </div> <!-- /#footer -->
+  </body>
+</html>
+<!--
+     FILE ARCHIVED ON 12:44:16 Sep 06, 2015 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 20:42:33 Jan 15, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+-->
+<!--
+playback timings (ms):
+  captures_list: 1.174
+  exclusion.robots: 0.111
+  exclusion.robots.policy: 0.091
+  esindex: 0.022
+  cdx.remote: 81.655
+  LoadShardBlock: 127.241 (3)
+  PetaboxLoader3.datanode: 129.554 (4)
+  PetaboxLoader3.resolve: 102.959 (2)
+  load_resource: 170.278
+-->

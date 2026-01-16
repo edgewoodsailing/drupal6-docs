@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" version="XHTML+RDFa 1.0" dir="ltr">
+<head profile="http://www.w3.org/1999/xhtml/vocab">
+
+
+
+
+
+
+
+
+  <meta name="HandheldFriendly" content="true"/>
+  <meta name="viewport" content="width=device-width"/>
+  <meta name="MobileOptimized" content="width"/>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+
+<meta name="Generator" content="Drupal 7 (http://drupal.org)"/>
+
+  <title>Forms API Quickstart Guide | Drupal 6 | Drupal API</title>
+  
+
+
+
+
+
+  
+
+
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+jQuery.extend(Drupal.settings, {"basePath":"\/","pathPrefix":"","ajaxPageState":{"theme":"bluecheese","theme_token":"6L3oFQhQRE849O1bDPSWvkzgFfOPCbZfGNl8E82uJyI","js":{"misc\/jquery.js":1,"misc\/jquery.once.js":1,"misc\/drupal.js":1,"misc\/jquery.cookie.js":1,"misc\/jquery.form.js":1,"misc\/ajax.js":1,"sites\/all\/modules\/codefilter\/codefilter.js":1,"sites\/all\/modules\/drupalorg_crosssite\/js\/jquery.timeago.js":1,"sites\/all\/modules\/drupalorg_crosssite\/js\/drupalorg_crosssite.js":1,"sites\/all\/modules\/views\/js\/base.js":1,"misc\/progress.js":1,"sites\/all\/modules\/views\/js\/ajax_view.js":1,"sites\/all\/modules\/ctools\/js\/collapsible-div.js":1,"sites\/all\/modules\/google_analytics\/googleanalytics.js":1,"0":1,"misc\/autocomplete.js":1,"sites\/all\/themes\/bluecheese\/js\/bluecheese.js":1},"css":{"modules\/system\/system.base.css":1,"modules\/system\/system.menus.css":1,"modules\/system\/system.messages.css":1,"modules\/system\/system.theme.css":1,"sites\/all\/modules\/api\/api.css":1,"sites\/all\/modules\/codefilter\/codefilter.css":1,"modules\/comment\/comment.css":1,"modules\/field\/theme\/field.css":1,"sites\/all\/modules\/logintoboggan\/logintoboggan.css":1,"modules\/node\/node.css":1,"modules\/user\/user.css":1,"sites\/all\/modules\/views\/css\/views.css":1,"sites\/all\/modules\/ctools\/css\/ctools.css":1,"sites\/all\/modules\/ctools\/css\/collapsible-div.css":1,"sites\/all\/themes\/bluecheese\/css\/styles.css":1}},"views":{"ajax_path":"\/views\/ajax","ajaxViews":{"views_dom_id:1a79dc7a0815af0fc212458509957e6a":{"view_name":"api_references","view_display_id":"block_related_topics","view_args":"14724","view_path":"api\/drupal\/developer!topics!forms_api.html\/6","view_base_path":null,"view_dom_id":"1a79dc7a0815af0fc212458509957e6a","pager_element":0},"views_dom_id:bd2dd591642abcc7ce6bdaf8fb017553":{"view_name":"api_listings","view_display_id":"block_items_file","view_args":"developer\/topics\/forms_api.html\/function\/19","view_path":"api\/drupal\/developer!topics!forms_api.html\/6","view_base_path":null,"view_dom_id":"bd2dd591642abcc7ce6bdaf8fb017553","pager_element":0},"views_dom_id:89ea4146551d764ee18059817ddb298e":{"view_name":"api_listings","view_display_id":"block_items_file","view_args":"developer\/topics\/forms_api.html\/constant\/19","view_path":"api\/drupal\/developer!topics!forms_api.html\/6","view_base_path":null,"view_dom_id":"89ea4146551d764ee18059817ddb298e","pager_element":0},"views_dom_id:7a843168dc789a14d6d666b0b3c092b4":{"view_name":"api_listings","view_display_id":"block_items_file","view_args":"developer\/topics\/forms_api.html\/global\/19","view_path":"api\/drupal\/developer!topics!forms_api.html\/6","view_base_path":null,"view_dom_id":"7a843168dc789a14d6d666b0b3c092b4","pager_element":0},"views_dom_id:ab5d984d60592774bc772ff0c4da5ada":{"view_name":"api_listings","view_display_id":"block_items_file","view_args":"developer\/topics\/forms_api.html\/class\/19","view_path":"api\/drupal\/developer!topics!forms_api.html\/6","view_base_path":null,"view_dom_id":"ab5d984d60592774bc772ff0c4da5ada","pager_element":0},"views_dom_id:6f9d86cb55bcbc1e302ec03bb4bcf23d":{"view_name":"api_listings","view_display_id":"block_items_file","view_args":"developer\/topics\/forms_api.html\/interface\/19","view_path":"api\/drupal\/developer!topics!forms_api.html\/6","view_base_path":null,"view_dom_id":"6f9d86cb55bcbc1e302ec03bb4bcf23d","pager_element":0},"views_dom_id:c77b000352b567a66aa30cf9fb182269":{"view_name":"api_listings","view_display_id":"block_items_file","view_args":"developer\/topics\/forms_api.html\/trait\/19","view_path":"api\/drupal\/developer!topics!forms_api.html\/6","view_base_path":null,"view_dom_id":"c77b000352b567a66aa30cf9fb182269","pager_element":0},"views_dom_id:8b0153a6f9e908a1a61e9e17ea555448":{"view_name":"api_listings","view_display_id":"block_items_file","view_args":"developer\/topics\/forms_api.html\/service\/19","view_path":"api\/drupal\/developer!topics!forms_api.html\/6","view_base_path":null,"view_dom_id":"8b0153a6f9e908a1a61e9e17ea555448","pager_element":0}}},"googleanalytics":{"trackOutbound":1,"trackMailto":1,"trackDownload":1,"trackDownloadExtensions":"7z|aac|arc|arj|asf|asx|avi|bin|csv|doc(x|m)?|dot(x|m)?|exe|flv|gif|gz|gzip|hqx|jar|jpe?g|js|mp(2|3|4|e?g)|mov(ie)?|msi|msp|pdf|phps|png|ppt(x|m)?|pot(x|m)?|pps(x|m)?|ppam|sld(x|m)?|thmx|qtm?|ra(m|r)?|sea|sit|tar|tgz|torrent|txt|wav|wma|wmv|wpd|xls(x|m|b)?|xlt(x|m)|xlam|xml|z|zip"},"urlIsAjaxTrusted":{"\/api\/drupal\/developer%21topics%21forms_api.html\/6":true}});
+//--><!]]>
+</script>
+<link rel="stylesheet" href="assets/css/consolidated.css">
+<link rel="icon" href="assets/images/favicon.ico">
+</head>
+<body class="html not-front not-logged-in one-sidebar sidebar-second page-api page-api-drupal page-api-drupal-developertopicsforms-apihtml page-api-drupal-developertopicsforms-apihtml- page-api-drupal-developertopicsforms-apihtml-6 drupalorg-site-api">
+  <div id="skip-link">
+    <a class="element-invisible element-focusable" href="#content">Skip to main content</a>
+    <a class="element-invisible element-focusable" href="#search-block-form">Skip to search</a>
+  </div>
+        <div id="header" class="clearfix">
+    <div id="header-screen" class="clearfix">
+      <div id="header-inner" class="container-12 clearfix">
+        <div id="nav-header" role="navigation">
+            <div class="region region-navigation">
+    <div id="block-system-main-menu" class="block block-system block-menu">
+<div class="block-inner">
+    
+  <div class="content">
+    <ul class="menu"><li class="first leaf"><a href="drupal6-api_drupal_6.html" title="Drupal 6 core">Drupal 6</a></li>
+<li class="leaf"><a href="/web/20150924130824/https://api.drupal.org/api/drupal/7" title="Drupal 7 core">Drupal 7</a></li>
+<li class="leaf"><a href="/web/20150924130824/https://api.drupal.org/api/drupal/8" title="Drupal 8 core">Drupal 8</a></li>
+<li class="leaf"><a href="/web/20150924130824/https://api.drupal.org/api/projects" title="">Other projects</a></li>
+<li class="last leaf"><a href="#" title="">Develop for Drupal</a></li>
+</ul>  </div>
+  </div>
+</div>
+<a href="#" class="home">◄ Go to Drupal.org</a>  </div>
+        </div> <!-- /#nav-header -->
+
+        <div id="header-content">
+          <div id="header-left">
+            <div id="header-left-inner">
+              <div id="site-name"><a href="/web/20150924130824/https://api.drupal.org/" title="Drupal API">Drupal API</a></div>
+                          </div> <!-- /#header-left-inner -->
+          </div> <!-- /#header-left -->
+
+          <div id="header-right">
+            <div id="header-right-inner" role="search">
+                          </div> <!-- /#header-right-inner -->
+          </div> <!-- /#header-right -->
+        </div> <!-- /#header-content -->
+
+        <div id="nav-masthead" role="navigation">
+          <ul><li class="homepage first"><a href="/web/20150924130824/https://api.drupal.org/">API Homepage</a></li>
+<li class="login-register last"><a href="/web/20150924130824/https://api.drupal.org/user?destination=api/drupal/developer%21topics%21forms_api.html/6">Log in / Register</a></li>
+</ul>        </div> <!-- /#nav-masthead -->
+      </div> <!-- /#header-inner -->
+    </div>
+  </div> <!-- /#header -->
+
+  <div id="page" class="container-12 clearfix">
+    <div id="page-inner">
+
+      <div id="page-heading">
+
+                  <div id="page-title-tools" class="clearfix" role="navigation">
+
+            <div class="page-title-wrapper">
+                                                <div id="page-title" class="h2"></div>
+                                          </div>
+
+                          <div id="page-tools"></div>
+                      </div> <!-- /#page-title-tools -->
+
+          
+          <h2 class="element-invisible">You are here</h2><div class="breadcrumb"><a href="drupal6-api_drupal_6.html">Drupal 6</a></div>
+                      <h1 id="page-subtitle">Forms API Quickstart Guide</h1>
+          
+        
+      </div> <!-- /#page-heading -->
+
+      
+              <div id="sidebar-first" role="complementary">
+          <div id="sidebar-first-region">
+                      </div> <!-- /#column-right-region-first -->
+        </div> <!-- /#column-right-first -->
+      
+      <div id="main" role="main">
+        
+        <div id="content" class="clearfix">
+                                        <div id="content-inner" class="clearfix">  <div class="region region-content">
+    <div id="block-system-main" class="block block-system">
+<div class="block-inner">
+    
+  <div class="content">
+    
+<ol id="api-alternatives"><li><a href="/web/20150924130824/https://api.drupal.org/api/drupal/developer%21topics%21forms_api.html/4.7">4.7 developer/topics/forms_api.html</a></li><li><a href="/web/20150924130824/https://api.drupal.org/api/drupal/developer%21topics%21forms_api.html/5">5 developer/topics/forms_api.html</a></li><li><a href="drupal6-api_drupal_developer_topics_forms_api.html_6.html" class="active">6 developer/topics/forms_api.html</a></li></ol>
+
+<p>The Drupal forms API is a powerful leap forward. It also allows for almost unlimited possibilities for custom theming, validation, and execution of forms. Even better, ANY form (even those in core) can be altered in almost any way imaginable--elements can be removed, added, and rearranged. This page is certainly not a comprehensive guide to this functionality, but should provide a good working foundation with which to do the most basic form creation, theming, validation, and execution. For programming details on form elements and their properties, please see the <a href="#">Forms API Reference</a>.</p>
+<h2>Creating Forms</h2>
+<p>Form elements are now declared in array fashion, with the hierarchical structure of the form elements themselves as array elements (which can be nested), and each form elements properties/attributes listed as array elements in key/value pairs--the key being the name of the property/attribute, and the value being the value of the property/attribute. For example, here's how to go about constructing a textfield form element:</p>
+<div class="codeblock">
+  <p><code><font color="#000000"> <font color="#0000BB">&lt;?php<br/>
+    $form</font><font color="#007700">[</font><font color="#DD0000">'foo'</font><font color="#007700">] = <a href="#" title="array array([mixed $... = ''])
+  Create an array" class="php-manual">array</a>(<br/>
+</font><font color="#DD0000">&nbsp;&nbsp;'#type' </font><font color="#007700">=&gt; </font><font color="#DD0000">'textfield'</font><font color="#007700">, </font><font color="#DD0000"><br/>
+ &nbsp;&nbsp;'#title' </font><font color="#007700">=&gt; </font><font color="#0000BB">t</font><font color="#007700">(</font><font color="#DD0000">'bar'</font><font color="#007700">),<br/>
+&nbsp;&nbsp;</font><font color="#DD0000">'#default_value' </font><font color="#007700">=&gt; </font><font color="#0000BB">$object</font><font color="#007700">[</font><font color="#DD0000">'foo'</font><font color="#007700">],<br/>
+&nbsp;&nbsp;</font></font></code><code><font color="#000000"><font color="#DD0000">'#size' </font><font color="#007700">=&gt; </font><font color="#0000BB">60</font><font color="#007700">,<br/>
+&nbsp;&nbsp;</font></font></code><code><font color="#000000"><font color="#DD0000">'#maxlength' </font><font color="#007700">=&gt; </font><font color="#0000BB">64</font><font color="#007700">, </font><font color="#DD0000"><br/>
+&nbsp;&nbsp;'#description' </font><font color="#007700">=&gt; </font><font color="#0000BB">t</font><font color="#007700">(</font><font color="#DD0000">'baz'</font><font color="#007700">),<br/>
+</font></font></code><code><font color="#000000"><font color="#007700">);<br/>
+  </font><font color="#0000BB">?&gt;</font> </font> </code></p>
+</div>
+<p>and a submit button:</p>
+<div class="codeblock">
+  <p><code><font color="#000000"> <font color="#0000BB">&lt;?php<br/>
+    $form</font><font color="#007700">[</font><font color="#DD0000">'submit'</font><font color="#007700">] = <a href="#" title="array array([mixed $... = ''])
+  Create an array" class="php-manual">array</a>(</font><font color="#DD0000"><br/>
+&nbsp; '#type' </font><font color="#007700">=&gt; </font><font color="#DD0000">'submit'</font><font color="#007700">,<br/>
+&nbsp;&nbsp;</font></font></code><code><font color="#000000"><font color="#DD0000">'#value' </font><font color="#007700">=&gt; </font><font color="#0000BB">t</font><font color="#007700">(</font><font color="#DD0000">'Save'</font><font color="#007700">),<br/>
+</font></font></code><code><font color="#000000"><font color="#007700">);<br/>
+  </font><font color="#0000BB">?&gt;</font> </font> </code></p>
+</div>
+<p>a few things to note:</p>
+<ol>
+  <li>The element's <code>name</code> property is declared in the <code>$form</code> array, at the very end of the array tree. For example, if an element in the form tree was structured like this:<br/>
+    <br/>
+    <div class="codeblock"><code><font color="#000000"> <font color="#0000BB">&lt;?php<br/>
+      $form</font><font color="#007700">[</font><font color="#DD0000">'account_settings'</font><font color="#007700">][</font><font color="#DD0000">'username'</font><font color="#007700">]<br/>
+    </font><font color="#0000BB">?&gt;</font> </font> </code></div>
+    <br/>
+    ...then that element's name property is 'username'--this is the key it will be available under in <code>$form_state['values']</code>, in your validation and submission functions, as the form code flattens the array in this fashion before it passes the key/value pairs. NOTE: if you wish to have the full tree structure passed to <code>$form_state['values']</code>, this is possible, and will be discussed later.</li>
+  <li>The type of form element is declared as an attribute with the <code>&#039;#type&#039;</code> property.</li>
+  <li>Properties/attributes keys are declared with surrounding quotes, beginning with a # sign. Values are strings.</li>
+  <li>The order of the properties/attributes doesn't matter, and any attributes that you don't need don't need to be declared. Many properties/attributes also have a default fallback value if not explicitly declared.</li>
+  <li>Don't use the <code>&#039;#value&#039;</code> attribute for any form elements that can be changed by the user. Use the <code>&#039;#default_value&#039;</code> attribute instead. Don't put values from  <code>$form_state['values']</code> (or <code>$_POST</code>) here! FormsAPI will deal with that for you; only put the <strong>original</strong> value of the field here.</li>
+</ol>
+<p>One great advantages of this system is that the explicitly named keys make deciphering the form element much easier.</p>
+<p>Let's take a look at a working piece of code using the API:</p>
+<div class="codeblock">
+			<p><code><font color="#000000"> <font color="#0000BB">&lt;?php<br/>
+              </font><font color="#007700">function </font><font color="#0000BB">test_form</font><font color="#007700">(</font><font color="#0000BB">$form_state</font><font color="#007700">) {<br/>
+&nbsp;&nbsp;</font><font color="#FF8000">// Access log settings:<br/>
+&nbsp;&nbsp;</font><font color="#0000BB">$options </font><font color="#007700">= <a href="#" title="array array([mixed $... = ''])
+  Create an array" class="php-manual">array</a>(</font><font color="#DD0000">'1' </font><font color="#007700">=&gt; </font><font color="#0000BB">t</font><font color="#007700">(</font><font color="#DD0000">'Enabled'</font><font color="#007700">), </font><font color="#DD0000">'0' </font><font color="#007700">=&gt; </font><font color="#0000BB">t</font><font color="#007700">(</font><font color="#DD0000">'Disabled'</font><font color="#007700">));<br/>
+&nbsp;&nbsp;</font><font color="#0000BB">$form</font><font color="#007700">[</font><font color="#DD0000">'access'</font><font color="#007700">] = <a href="#" title="array array([mixed $... = ''])
+  Create an array" class="php-manual">array</a>(</font><font color="#DD0000"><br/>
+&nbsp;&nbsp;&nbsp; '#type' </font><font color="#007700">=&gt; </font><font color="#DD0000">'fieldset'</font><font color="#007700">, </font><font color="#DD0000"><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;'#title' </font><font color="#007700">=&gt; </font><font color="#0000BB">t</font><font color="#007700">(</font><font color="#DD0000">'Access log settings'</font><font color="#007700">), </font><font color="#DD0000"><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;'#tree' </font><font color="#007700">=&gt; </font><font color="#0000BB">TRUE</font><font color="#007700">,<br/>
+&nbsp;&nbsp;</font></font></code><code><font color="#000000"><font color="#007700">);<br/>
+&nbsp;&nbsp;</font><font color="#0000BB">$form</font><font color="#007700">[</font><font color="#DD0000">'access'</font><font color="#007700">][</font><font color="#DD0000">'log'</font><font color="#007700">] = <a href="#" title="array array([mixed $... = ''])
+  Create an array" class="php-manual">array</a>(</font><font color="#DD0000"><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;'#type' </font><font color="#007700">=&gt; </font><font color="#DD0000">'radios'</font><font color="#007700">, </font><font color="#DD0000"><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;'#title' </font><font color="#007700">=&gt; </font><font color="#0000BB">t</font><font color="#007700">(</font><font color="#DD0000">'Log'</font><font color="#007700">), </font><font color="#DD0000"><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;'#default_value' </font><font color="#007700">=&gt;&nbsp;&nbsp;</font><font color="#0000BB">variable_get</font><font color="#007700">(</font><font color="#DD0000">'log'</font><font color="#007700">, </font><font color="#0000BB">0</font><font color="#007700">), </font><font color="#DD0000"><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;'#options' </font><font color="#007700">=&gt; </font><font color="#0000BB">$options</font><font color="#007700">, </font><font color="#DD0000"><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;'#description' </font><font color="#007700">=&gt; </font><font color="#0000BB">t</font><font color="#007700">(</font><font color="#DD0000">'The log.'</font><font color="#007700">),<br/>
+&nbsp;&nbsp;);<br/>
+&nbsp;&nbsp;</font><font color="#0000BB">$period </font><font color="#007700">= </font><font color="#0000BB">drupal_map_assoc</font><font color="#007700">(<a href="#" title="array array([mixed $... = ''])
+  Create an array" class="php-manual">array</a>(</font><font color="#0000BB">3600</font><font color="#007700">, </font><font color="#0000BB">10800</font><font color="#007700">, </font><font color="#0000BB">21600</font><font color="#007700">, </font><font color="#0000BB">32400</font><font color="#007700">, </font><font color="#0000BB">43200</font><font color="#007700">, </font><font color="#0000BB">86400</font><font color="#007700">, </font><font color="#0000BB">172800</font><font color="#007700">, </font><font color="#0000BB">259200</font><font color="#007700">, </font><font color="#0000BB">604800</font><font color="#007700">, </font><font color="#0000BB">1209600</font><font color="#007700">, </font><font color="#0000BB">2419200</font><font color="#007700">, </font><font color="#0000BB">4838400</font><font color="#007700">, </font><font color="#0000BB">9676800</font><font color="#007700">), </font><font color="#DD0000">'format_interval'</font><font color="#007700">);<br/>
+&nbsp;&nbsp;</font><font color="#0000BB">$form</font><font color="#007700">[</font><font color="#DD0000">'access'</font><font color="#007700">][</font><font color="#DD0000">'timer'</font><font color="#007700">] = <a href="#" title="array array([mixed $... = ''])
+  Create an array" class="php-manual">array</a>(<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;</font><font color="#DD0000">'#type' </font><font color="#007700">=&gt; </font><font color="#DD0000">'select'</font><font color="#007700">, </font><font color="#DD0000"><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;'#title' </font><font color="#007700">=&gt; </font><font color="#0000BB">t</font><font color="#007700">(</font><font color="#DD0000">'Discard logs older than'</font><font color="#007700">), </font><font color="#DD0000"><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;'#default_value' </font><font color="#007700">=&gt; </font><font color="#0000BB">variable_get</font><font color="#007700">(</font><font color="#DD0000">'timer'</font><font color="#007700">, </font><font color="#0000BB">259200</font><font color="#007700">), </font><font color="#DD0000"><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;'#options' </font><font color="#007700">=&gt; </font><font color="#0000BB">$period</font><font color="#007700">, </font><font color="#DD0000"><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;'#description' </font><font color="#007700">=&gt; </font><font color="#0000BB">t</font><font color="#007700">(</font><font color="#DD0000">'The timer.'</font><font color="#007700">),<br/>
+&nbsp;&nbsp;);<br/>
+&nbsp;&nbsp;</font><font color="#FF8000">// Description<br/>
+&nbsp;&nbsp;</font><font color="#0000BB">$form</font><font color="#007700">[</font><font color="#DD0000">'details'</font><font color="#007700">] = <a href="#" title="array array([mixed $... = ''])
+  Create an array" class="php-manual">array</a>(<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;</font><font color="#DD0000">'#type' </font><font color="#007700">=&gt; </font><font color="#DD0000">'fieldset'</font><font color="#007700">, </font><font color="#DD0000"><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;'#title' </font><font color="#007700">=&gt; </font><font color="#0000BB">t</font><font color="#007700">(</font><font color="#DD0000">'Details'</font><font color="#007700">), </font><font color="#DD0000"><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;'#collapsible' </font><font color="#007700">=&gt; </font><font color="#0000BB">TRUE</font><font color="#007700">, </font><font color="#DD0000"><br/>
+&nbsp; &nbsp;&nbsp;'#collapsed' </font><font color="#007700">=&gt; </font><font color="#0000BB">TRUE,<br/>
+&nbsp;&nbsp;</font><font color="#007700">);<br/>
+&nbsp;&nbsp;</font><font color="#0000BB">$form</font><font color="#007700">[</font><font color="#DD0000">'details'</font><font color="#007700">][</font><font color="#DD0000">'description'</font><font color="#007700">] = <a href="#" title="array array([mixed $... = ''])
+  Create an array" class="php-manual">array</a>(<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;</font><font color="#DD0000">'#type' </font><font color="#007700">=&gt; </font><font color="#DD0000">'textarea'</font><font color="#007700">, </font><font color="#DD0000"><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;'#title' </font><font color="#007700">=&gt; </font><font color="#0000BB">t</font><font color="#007700">(</font><font color="#DD0000">'Describe it'</font><font color="#007700">), </font><font color="#DD0000"><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;'#default_value' </font><font color="#007700">=&gt;&nbsp;&nbsp;</font><font color="#0000BB">variable_get</font><font color="#007700">(</font><font color="#DD0000">'description'</font><font color="#007700">, </font><font color="#DD0000">''</font><font color="#007700">), </font><font color="#DD0000"><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;'#cols' </font><font color="#007700">=&gt; </font><font color="#0000BB">60</font><font color="#007700">, </font><font color="#DD0000"><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;'#rows' </font><font color="#007700">=&gt; </font><font color="#0000BB">5</font><font color="#007700">, </font><font color="#DD0000"><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;'#description' </font><font color="#007700">=&gt; </font><font color="#0000BB">t</font><font color="#007700">(</font><font color="#DD0000">'Log description.'</font><font color="#007700">),<br/>
+&nbsp;&nbsp;);<br/>
+&nbsp;&nbsp;</font><font color="#0000BB">$form</font><font color="#007700">[</font><font color="#DD0000">'details'</font><font color="#007700">][</font><font color="#DD0000">'admin'</font><font color="#007700">] = <a href="#" title="array array([mixed $... = ''])
+  Create an array" class="php-manual">array</a>(</font><font color="#DD0000"><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;'#type' </font><font color="#007700">=&gt; </font><font color="#DD0000">'checkbox'</font><font color="#007700">, </font><font color="#DD0000"><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;'#title' </font><font color="#007700">=&gt; </font><font color="#0000BB">t</font><font color="#007700">(</font><font color="#DD0000">'Only admin can view'</font><font color="#007700">), </font><font color="#DD0000"><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;'#default_value' </font><font color="#007700">=&gt; </font><font color="#0000BB">variable_get</font><font color="#007700">(</font><font color="#DD0000">'admin'</font><font color="#007700">, </font><font color="#0000BB">0</font><font color="#007700">),<br/>
+&nbsp;&nbsp;);<br/>
+&nbsp;&nbsp;</font><font color="#0000BB">$form</font><font color="#007700">[</font><font color="#DD0000">'name'</font><font color="#007700">] = <a href="#" title="array array([mixed $... = ''])
+  Create an array" class="php-manual">array</a>(</font><font color="#DD0000"><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;'#type' </font><font color="#007700">=&gt; </font><font color="#DD0000">'textfield'</font><font color="#007700">, </font><font color="#DD0000"><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;'#title' </font><font color="#007700">=&gt; </font><font color="#0000BB">t</font><font color="#007700">(</font><font color="#DD0000">'Name'</font><font color="#007700">), </font><font color="#DD0000"><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;'#size' </font><font color="#007700">=&gt; </font><font color="#0000BB">30</font><font color="#007700">, </font><font color="#DD0000"><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;'#maxlength' </font><font color="#007700">=&gt; </font><font color="#0000BB">64</font><font color="#007700">, </font><font color="#DD0000"><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;'#description' </font><font color="#007700">=&gt; </font><font color="#0000BB">t</font><font color="#007700">(</font><font color="#DD0000">'Enter the name for this group of settings'</font><font color="#007700">),<br/>
+&nbsp;&nbsp;);<br/>
+&nbsp;&nbsp;</font><font color="#0000BB">$form</font><font color="#007700">[</font><font color="#DD0000">'hidden'</font><font color="#007700">] = <a href="#" title="array array([mixed $... = ''])
+  Create an array" class="php-manual">array</a>(</font><font color="#DD0000">'#type' </font><font color="#007700">=&gt; </font><font color="#DD0000">'value'</font><font color="#007700">, </font><font color="#DD0000">'#value' </font><font color="#007700">=&gt; </font><font color="#DD0000">'is_it_here'</font><font color="#007700">);<br/>
+&nbsp;&nbsp;</font><font color="#0000BB">$form</font><font color="#007700">[</font><font color="#DD0000">'submit'</font><font color="#007700">] = <a href="#" title="array array([mixed $... = ''])
+  Create an array" class="php-manual">array</a>(</font><font color="#DD0000">'#type' </font><font color="#007700">=&gt; </font><font color="#DD0000">'submit'</font><font color="#007700">, </font><font color="#DD0000">'#value' </font><font color="#007700">=&gt; </font><font color="#0000BB">t</font><font color="#007700">(</font><font color="#DD0000">'Save'</font><font color="#007700">));<br/>
+&nbsp;&nbsp;return </font><font color="#0000BB">$form</font><font color="#007700">;<br/>
+      }<br/>
+<br/>
+<font color="#007700">function </font><font color="#0000BB">test_page</font><font color="#007700">() {<br/>
+&nbsp;&nbsp;return </font><font color="#0000BB">drupal_get_form</font><font color="#007700">(</font><font color="#DD0000">'test_form'</font><font color="#007700">)</font><font color="#007700">;<br/>
+      }<br/>
+
+</font><font color="#0000BB">?&gt;</font> </font></code></p>
+</div>
+<p>This example demonstrates how form elements can be built in a hierarchical fashion by expanding and layering the form array.  There are two functions involved - the function that builds the form, and another that renders the form using <code><a href="/web/20150924130824/https://api.drupal.org/api/drupal/includes%21form.inc/function/drupal_get_form/6" title="Retrieves a form from a constructor function, or from the cache if
+the form was built in a previous page-load. The form is then passed
+on for processing, after and rendered for display if necessary." class="local">drupal_get_form</a>()</code>. Note that the form builder function always takes <code>$form_state</code> as its first argument, though for basic usage (as here) it is not used. Also note that the test_page() function that renders the form is returning the rendered HTML output, which is what you would need to do if test_page() is the page callback from a <a href="/web/20150924130824/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_menu/6" title="Define menu items and page callbacks." class="local">hook_menu</a>() implementation, for example.</p>
+<p>Notice that the first layer is made up of two form groups, 'access', and 'details', and that inside each of these groups, one layer down, are some individual form elements. Order of construction is important here, as the form building code will default to the constructed order of the <code>$form</code> array when it builds the form (this can be overridden, and will be discussed later in the custom theming section). </p>
+<p>For form groups, the <code>&#039;#type&#039;</code> parameter is set to <code>&#039;fieldset&#039;</code>, and notice how the <code>&#039;details&#039;</code> form group is made into a collapsed form group with the addition of a few attributes.</p>
+<p>All groups/elements are been built into the master <code>$form</code> array by the builder function.</p>
+<p>The <code>drupal_get_form</code> function is the &quot;key&quot; function in the Forms API. Note that in its basic usage, it takes just one argument, a string which
+is both the form ID and also the name of the function that builds the <code>$form</code> array. Because the form ID is generally also the name of a function, it must be a valid PHP variable name. It should start with a letter or underscore, followed by any number of letters, numbers, or underscores; spaces and hyphens are not allowed. <code>drupal_get_form</code> can take optional additional arguments, which will be simply passed on to the <code>$form</code> builder function.</p>
+
+
+<code>drupal_get_form</code> does the following:</p>
+<ul>
+  <li>Starts the entire form-building process by getting the  <code>$form</code> from the builder function</li>
+  <li>Translates the <code>$form['name']</code> items into actual form elements</li>
+  <li>Performs any validation and &quot;clean-up&quot; that needs to be done, and calls custom validation functions if declared</li>
+  <li>Submits the form if a submit function is declared, and the form has been submitted</li>
+  <li>Calls any custom theming functions that have been declared</li>
+  <li>Returns an HTML string which contains the actual form.</li>
+</ul>
+<p>For more detailed information, also see the API page for <code><a href="/web/20150924130824/https://api.drupal.org/api/drupal/includes%21form.inc/function/drupal_get_form/6" title="Retrieves a form from a constructor function, or from the cache if
+the form was built in a previous page-load. The form is then passed
+on for processing, after and rendered for display if necessary." class="local">drupal_get_form</a>()</code></p>
+<p><em>An important thing to note:</em> notice that <code>$form[&#039;access&#039;]</code> has a <code>&#039;#tree&#039; =&gt; TRUE</code> attribute. this setting retains the full tree structure for all elements under it when it is passed to <code>$form_state['values']</code>. you must explicitly declare this anywhere you wish to retain an array's full hierarchy when it is passed.</p>
+
+<h2>Theming Forms</h2>
+<p>The API makes custom theming of all forms (including those found in core) possible. This custom theming becomes possible when all hard coded theming elements have been abstracted, so that they can be overridden at time of form generation. The abstraction is accomplished using one of the following methods:</p>
+<ol>
+  <li>Adding <code>'#theme'</code> attributes to the form and/or elements. This allows you to specify which theme function will be used to render the form or elements, overriding the default theming function.</li>
+  <li>Including any markup directly as an element in the $form array:
+    <ul>
+      <li>There are <code>&#039;#prefix&#039;</code> and <code>&#039;#suffix&#039;</code> attributes, and these will place the declared markup either before or after the form element in question. for example:
+        <div class="codeblock"><code><font color="#000000"> <font color="#0000BB">&lt;?php<br/>
+          $form</font><font color="#007700">[</font><font color="#DD0000">'access'</font><font color="#007700">] = <a href="#" title="array array([mixed $... = ''])
+  Create an array" class="php-manual">array</a>(</font><font color="#DD0000"><br/>
+&nbsp;          '#type' </font><font color="#007700">=&gt; </font><font color="#DD0000">'fieldset'</font><font color="#007700">, </font><font color="#DD0000"><br/>
+&nbsp;&nbsp;'#title' </font><font color="#007700">=&gt; </font><font color="#0000BB">t</font><font color="#007700">(</font><font color="#DD0000">'Access log settings'</font><font color="#007700">), </font><font color="#DD0000"><br/>
+&nbsp;&nbsp;'#prefix' </font><font color="#007700">=&gt; </font><font color="#DD0000">'&lt;div class=&quot;foo&quot;&gt;'</font><font color="#007700">, </font><font color="#DD0000"><br/>
+&nbsp;&nbsp;'#suffix' </font><font color="#007700">=&gt; </font><font color="#DD0000">'&lt;/div&gt;',<br/>
+</font><font color="#007700">);<br/>
+          </font><font color="#0000BB">?&gt;</font> </font> </code></div>
+        <p>...will place the div tags before and after the entire form group (meaning the form elements of the group will also be enclosed in the div). if you were to put those attributes in one of the form elements inside that form group, then they would only wrap that particular element, etc.</p>
+      </li>
+      <li>There is a <code>&#039;#markup&#039;</code> type which you can place anywhere in the form, and its value will be output directly in its specified location in the forms hierarchy when the form is rendered. example:<br/>
+        <br/>
+        <div class="codeblock"><code><font color="#000000"> <font color="#0000BB">&lt;?php<br/>
+          $form</font><font color="#007700">[</font><font color="#DD0000">'div_tag'</font><font color="#007700">] = <a href="#" title="array array([mixed $... = ''])
+  Create an array" class="php-manual">array</a>(</font><font color="#DD0000">'#type' </font><font color="#007700">=&gt; </font><font color="#DD0000">'markup'</font><font color="#007700">, </font><font color="#DD0000">'#value' </font><font color="#007700">=&gt; </font><font color="#DD0000">'&lt;div class=&quot;foo&quot;&gt;'</font><font color="#007700">);<br/>
+          </font><font color="#0000BB">?&gt;</font> </font> </code></div>
+        <p>This markup form element can then be accessed/altered through its name in the array, 'div_tag'</p>
+        <p><em>NOTE:</em> it's not necessary to explicitly declare the type as markup, since type will default to markup if none is declared.</p>
+      </li>
+    </ul>
+  </li>
+  <li>Break out any markup into a separate theme function. This is the preferred method if the markup has any degree of complication. it is accomplished by creating a theme function with <em>theme_</em> prepended to the name of the form ID that is to be themed. in cases where you want to use the same theming function for more than one form, you can include the optional callback arg in <code>drupal_get_form</code>--in which case the third arg of <code>drupal_get_form</code> will be a string containing the name of the callback function which the form building code will call, and the theming function will be <em>theme_</em> prepended to the name of the callback.
+    <p>example:</p>
+    <p>For our above form, we could create a custom theming function as follows:</p>
+    <div class="codeblock"><code><font color="#000000"> <font color="#0000BB">&lt;?php<br/>
+      </font><font color="#007700">function </font><font color="#0000BB">theme_test_form</font><font color="#007700">(</font><font color="#0000BB">$form</font><font color="#007700">) {<br/>
+&nbsp;&nbsp;</font><font color="#0000BB">$output </font><font color="#007700">= </font><font color="#DD0000">''</font><font color="#007700">;<br/>
+&nbsp;&nbsp;</font><font color="#0000BB">$output </font><font color="#007700">.= </font><font color="#0000BB">drupal_render</font><font color="#007700">(</font><font color="#0000BB">$form</font><font color="#007700">[</font><font color="#DD0000">'name'</font><font color="#007700">]);<br/>
+&nbsp;&nbsp;</font><font color="#0000BB">$output </font><font color="#007700">.= </font><font color="#DD0000">'&lt;div class=&quot;foo&quot;&gt;'</font><font color="#007700">;<br/>
+&nbsp;&nbsp;</font><font color="#0000BB">$output </font><font color="#007700">.= </font><font color="#0000BB">drupal_render</font><font color="#007700">(</font><font color="#0000BB">$form</font><font color="#007700">[</font><font color="#DD0000">'access'</font><font color="#007700">]);<br/>
+&nbsp;&nbsp;</font><font color="#0000BB">$output </font><font color="#007700">.= </font><font color="#DD0000">'&lt;div class=&quot;bar&quot;&gt;'</font><font color="#007700">;<br/>
+&nbsp;&nbsp;</font><font color="#0000BB">$output </font><font color="#007700">.= </font><font color="#0000BB">drupal_render</font><font color="#007700">(</font><font color="#0000BB">$form</font><font color="#007700">[</font><font color="#DD0000">'details'</font><font color="#007700">]);<br/>
+&nbsp;&nbsp;</font><font color="#0000BB">$output </font><font color="#007700">.= </font><font color="#DD0000">'&lt;/div&gt;&lt;/div&gt;'</font><font color="#007700">;<br/>
+&nbsp;&nbsp;</font><font color="#0000BB">$output </font><font color="#007700">.= </font><font color="#0000BB">drupal_render</font><font color="#007700">(</font><font color="#0000BB">$form</font><font color="#007700">);<br/>
+&nbsp;&nbsp;return </font><font color="#0000BB">$output</font><font color="#007700">;<br/>
+      }<br/>
+    </font><font color="#0000BB">?&gt;</font> </font> </code></div>
+    <p>A few things to note:</p>
+    <ol>
+      <li>The theme function has one argument, which is the form array that it will theme</li>
+      <li>You build and return an output string just as you would do in a regular theming function</li>
+      <li>Form elements are rendered using the <code>drupal_render</code> function</li>
+      <li>If you call <code>drupal_render</code> and pass it an array of elements (as in a fieldset), it will render all the elements in the passed array, in the order in which they were built in the form array.</li>
+      <li>While the default order of rendering for a form is the order in which it was built, you can override that in the theme function by calling <code>drupal_render</code> for any element in the place where you would like it to be rendered. In the above example, this was done with <code>$form[&#039;name&#039;]</code>.</li>
+      <li>The rendering code keeps track of which elements have been rendered, and will only allow them to be rendered once. Notice that <code>drupal_render</code> is called for the entire form array at the very end of the theming function, but it will only render the remaining unrendered element, which in this case is the submit button. calling <code><a href="/web/20150924130824/https://api.drupal.org/api/drupal/includes%21common.inc/function/drupal_render/6" title="Renders HTML given a structured array tree." class="local">drupal_render</a>($form)</code> is a common way to end a theming function, as it will then render any submit buttons and/or hidden fields that have been declared in the form in a single call.</li>
+    </ol>
+  </li>
+</ol>
+
+<h2>Validating Forms</h2>
+<p>The form API has general form validation which it performs on all submitted forms. If there is additional validation you wish to perform on a submitted form, you can create a validation function. the name of the validation function is the form ID with <em>_validate</em> appended to it. the function has two args: <code>$form</code> and <code>$form_state</code>. <code>$form</code> is the form array of the executed form, and <code>$form_state['values']</code> contains the form values which you may perform validation on.  (Note - in more advanced usage, several forms may share a _validate or _submit function - so if the form's ID is needed, it can be retrieved from <code>$form['form_id']['#value']</code>, or <code>$form_state['values']['form_id']</code>.)</p>
+<p>Here's an example validation function for our example code:</p>
+<div class="codeblock"><code><font color="#000000"> <font color="#0000BB">&lt;?php<br/>
+  </font><font color="#007700">function </font><font color="#0000BB">test_form_validate</font><font color="#007700">(</font><font color="#0000BB">$form</font><font color="#007700">, </font><font color="#0000BB">&amp;$form_state</font><font color="#007700">) {<br/>
+&nbsp;&nbsp;if (</font><font color="#0000BB">$form_state['values']</font><font color="#007700">[</font><font color="#DD0000">'name'</font><font color="#007700">] == </font><font color="#DD0000">''</font><font color="#007700">) {<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;</font><font color="#0000BB">form_set_error</font><font color="#007700">(</font><font color="#DD0000">''</font><font color="#007700">, </font><font color="#0000BB">t</font><font color="#007700">(</font><font color="#DD0000">'You must select a name for this group of settings.'</font><font color="#007700">));<br/>
+&nbsp;&nbsp;}<br/>
+  }<br/>
+</font><font color="#0000BB">?&gt;</font> </font> </code></div>
+<h2>Submitting Forms</h2>
+<p>The normal method of submitting forms with the API is through the use of a form submit function. This has the same naming convention and arguments as the validation function, except <em>_submit</em> is appended instead. Any forms which are submitted from a button of <code>type =&gt; &#039;submit&#039;</code> will be passed to their corresponding submit function if it is available. </p>
+<p>example:</p>
+<div class="codeblock"><code><font color="#000000"> <font color="#0000BB">&lt;?php<br/>
+  </font><font color="#007700">function </font><font color="#0000BB">test_form_submit</font><font color="#007700">(</font><font color="#0000BB">$form</font><font color="#007700">, </font><font color="#0000BB">&amp;$form_state</font><font color="#007700">) {<br/>
+&nbsp;&nbsp;</font><font color="#0000BB">db_query</font><font color="#007700">(</font><font color="#DD0000">&quot;INSERT INTO {table} (name, log, hidden) VALUES ('%s', %d, '%s')&quot;</font><font color="#007700">, </font><font color="#0000BB">$form_state['values']</font><font color="#007700">[</font><font color="#DD0000">'name'</font><font color="#007700">], </font><font color="#0000BB">$form_state['values']</font><font color="#007700">[</font><font color="#DD0000">'access'</font><font color="#007700">][</font><font color="#DD0000">'log'</font><font color="#007700">],&nbsp;&nbsp;</font><font color="#0000BB">$form_state['values']</font><font color="#007700">[</font><font color="#DD0000">'hidden'</font><font color="#007700">]);<br/>
+&nbsp;&nbsp;</font><font color="#0000BB">drupal_set_message</font><font color="#007700">(</font><font color="#0000BB">t</font><font color="#007700">(</font><font color="#DD0000">'Your form has been saved.'</font><font color="#007700">));<br/>
+}<br/></font><font color="#0000BB">?&gt;</font> </font> </code></div>
+<p>a few things to note: </p>
+<ol>
+  <li>A submit function is called only if a submit button was present and exists in the $_POST, and validation did not fail.
+  </li>
+  <li>The <code>$form_state['values']</code> array will not usually have the same hierarchical structure as the constructed <code>$form</code> array (due to the flattening discussed previously), so be aware of what arrays have been flattened, and what arrays have retained their hierarchy by use of the <code>tree =&gt; TRUE</code> attribute. notice above that 'statistics_enable_access_log' belongs to a tree'd array, and the full array structure must be used to access the value.</li>
+  <li>If a form has a submit function, then hidden form values are not needed. Instead, any values that you need to pass to <code>$form_state['values']</code> can be declared in the <code>$form</code> array as such:<br/>
+    <br/>
+    <div class="codeblock"><code><font color="#000000"> <font color="#0000BB">&lt;?php<br/>
+      $form</font><font color="#007700">[</font><font color="#DD0000">'foo'</font><font color="#007700">] = <a href="#" title="array array([mixed $... = ''])
+  Create an array" class="php-manual">array</a>(</font><font color="#DD0000">'#type' </font><font color="#007700">=&gt; </font><font color="#DD0000">'value'</font><font color="#007700">, </font><font color="#DD0000">'#value' </font><font color="#007700">=&gt; </font><font color="#DD0000">'bar'</font><font color="#007700">)<br/>
+    </font><font color="#0000BB">?&gt;</font> </font> </code></div>
+    <p>This is accessed in <code>$form_state['values'][&#039;foo&#039;]</code>, with a value of <em>bar</em>. This method is preferred because the values are not sent to the browser.</p>
+  </li>
+  <li>To determine where the user should be sent after the form is processed, the _submit function can place a path or URL in <code>$form_state['redirect']</code> which will be the target of a drupal_goto; every form is redirected after a submit. If you store nothing in <code>$form_state['redirect']</code>, the form will simply be redirected to itself after a submit. It is polite to use <code><font color="#0000BB"><a href="/web/20150924130824/https://api.drupal.org/api/drupal/includes%21bootstrap.inc/function/drupal_set_message/6" title="Set a message which reflects the status of the performed operation." class="local">drupal_set_message</a>()</font></code> to explain to the user that the submission was successful.
+  </li>
+</ol>
+
+<h2>Understanding the Flow</h2>
+<p>An important concept with Forms API compared to using raw HTML forms (as in Drupal 4.6 and before) is that the <code><font color="#0000BB"><a href="/web/20150924130824/https://api.drupal.org/api/drupal/includes%21form.inc/function/drupal_get_form/6" title="Retrieves a form from a constructor function, or from the cache if
+the form was built in a previous page-load. The form is then passed
+on for processing, after and rendered for display if necessary." class="local">drupal_get_form</a>()</font></code> function handles both presenting and responding to the form. What this means is that the $form array you construct in your function will be built first when the form is presented, and again when the form is submitted.</p>
+<p>The practical upshot to this is that many developers immediately find themselves asking the question of <em>"where does my data get stored?"</em>. The answer is simply that it doesn't. You put your $form data together, perhaps loading your object from the database and filling in #default_values, the form builder then checks this against what was posted. What you gain from this, however, is that the FormsAPI can deal with your data securely. Faking a POST is much harder since it won't let values that weren't actually on the form come through to the $form_state['values'] in your submit function, and in your 'select' types, it will check to ensure that the value actually existed in the select and reject the form if it was not. In addition, Drupal adds, by default, a security token to each form that will protect against cross-site forgery.
+
+
+
+
+
+<h3>File</h3>
+ developer/topics/forms_api.html
+<div class="ctools-collapsible-container ctools-collapsed"><div class="ctools-collapsible-handle">View source</div><div class="ctools-collapsible-content"><pre>&lt;!DOCTYPE html PUBLIC &quot;-//W3C//DTD XHTML 1.0 Transitional//EN&quot; &quot;http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd&quot;&gt;
+&lt;html xmlns=&quot;http://www.w3.org/1999/xhtml&quot;&gt;
+&lt;head&gt;
+&lt;title&gt;Forms API Quickstart Guide&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;Forms API Quickstart Guide&lt;/h1&gt;
+&lt;p&gt;The Drupal forms API is a powerful leap forward. It also allows for almost unlimited possibilities for custom theming, validation, and execution of forms. Even better, ANY form (even those in core) can be altered in almost any way imaginable--elements can be removed, added, and rearranged. This page is certainly not a comprehensive guide to this functionality, but should provide a good working foundation with which to do the most basic form creation, theming, validation, and execution. For programming details on form elements and their properties, please see the &lt;a href=&quot;http://api.drupal.org/api/file/developer/topics/forms_api_reference.html/6&quot;&gt;Forms API Reference&lt;/a&gt;.&lt;/p&gt;
+&lt;h2&gt;Creating Forms&lt;/h2&gt;
+&lt;p&gt;Form elements are now declared in array fashion, with the hierarchical structure of the form elements themselves as array elements (which can be nested), and each form elements properties/attributes listed as array elements in key/value pairs--the key being the name of the property/attribute, and the value being the value of the property/attribute. For example, here's how to go about constructing a textfield form element:&lt;/p&gt;
+&lt;div class=&quot;codeblock&quot;&gt;
+  &lt;p&gt;&lt;code&gt;&lt;font color=&quot;#000000&quot;&gt; &lt;font color=&quot;#0000BB&quot;&gt;&amp;lt;?php&lt;br /&gt;
+    $form&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;[&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'foo'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;] = array(&lt;br /&gt;
+&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&amp;nbsp;&amp;nbsp;'#type' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'textfield'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+ &amp;nbsp;&amp;nbsp;'#title' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;t&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'bar'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;),&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'#default_value' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$object&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;[&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'foo'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;],&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;/font&gt;&lt;/code&gt;&lt;code&gt;&lt;font color=&quot;#000000&quot;&gt;&lt;font color=&quot;#DD0000&quot;&gt;'#size' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;60&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;,&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;/font&gt;&lt;/code&gt;&lt;code&gt;&lt;font color=&quot;#000000&quot;&gt;&lt;font color=&quot;#DD0000&quot;&gt;'#maxlength' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;64&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;'#description' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;t&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'baz'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;),&lt;br /&gt;
+&lt;/font&gt;&lt;/font&gt;&lt;/code&gt;&lt;code&gt;&lt;font color=&quot;#000000&quot;&gt;&lt;font color=&quot;#007700&quot;&gt;);&lt;br /&gt;
+  &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;?&amp;gt;&lt;/font&gt; &lt;/font&gt; &lt;/code&gt;&lt;/p&gt;
+&lt;/div&gt;
+&lt;p&gt;and a submit button:&lt;/p&gt;
+&lt;div class=&quot;codeblock&quot;&gt;
+  &lt;p&gt;&lt;code&gt;&lt;font color=&quot;#000000&quot;&gt; &lt;font color=&quot;#0000BB&quot;&gt;&amp;lt;?php&lt;br /&gt;
+    $form&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;[&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'submit'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;] = array(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+&amp;nbsp; '#type' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'submit'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;,&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;/font&gt;&lt;/code&gt;&lt;code&gt;&lt;font color=&quot;#000000&quot;&gt;&lt;font color=&quot;#DD0000&quot;&gt;'#value' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;t&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'Save'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;),&lt;br /&gt;
+&lt;/font&gt;&lt;/font&gt;&lt;/code&gt;&lt;code&gt;&lt;font color=&quot;#000000&quot;&gt;&lt;font color=&quot;#007700&quot;&gt;);&lt;br /&gt;
+  &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;?&amp;gt;&lt;/font&gt; &lt;/font&gt; &lt;/code&gt;&lt;/p&gt;
+&lt;/div&gt;
+&lt;p&gt;a few things to note:&lt;/p&gt;
+&lt;ol&gt;
+  &lt;li&gt;The element's &lt;code&gt;name&lt;/code&gt; property is declared in the &lt;code&gt;$form&lt;/code&gt; array, at the very end of the array tree. For example, if an element in the form tree was structured like this:&lt;br /&gt;
+    &lt;br /&gt;
+    &lt;div class=&quot;codeblock&quot;&gt;&lt;code&gt;&lt;font color=&quot;#000000&quot;&gt; &lt;font color=&quot;#0000BB&quot;&gt;&amp;lt;?php&lt;br /&gt;
+      $form&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;[&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'account_settings'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;][&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'username'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;]&lt;br /&gt;
+    &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;?&amp;gt;&lt;/font&gt; &lt;/font&gt; &lt;/code&gt;&lt;/div&gt;
+    &lt;br /&gt;
+    ...then that element's name property is 'username'--this is the key it will be available under in &lt;code&gt;$form_state['values']&lt;/code&gt;, in your validation and submission functions, as the form code flattens the array in this fashion before it passes the key/value pairs. NOTE: if you wish to have the full tree structure passed to &lt;code&gt;$form_state['values']&lt;/code&gt;, this is possible, and will be discussed later.&lt;/li&gt;
+  &lt;li&gt;The type of form element is declared as an attribute with the &lt;code&gt;&amp;#039;#type&amp;#039;&lt;/code&gt; property.&lt;/li&gt;
+  &lt;li&gt;Properties/attributes keys are declared with surrounding quotes, beginning with a # sign. Values are strings.&lt;/li&gt;
+  &lt;li&gt;The order of the properties/attributes doesn't matter, and any attributes that you don't need don't need to be declared. Many properties/attributes also have a default fallback value if not explicitly declared.&lt;/li&gt;
+  &lt;li&gt;Don't use the &lt;code&gt;&amp;#039;#value&amp;#039;&lt;/code&gt; attribute for any form elements that can be changed by the user. Use the &lt;code&gt;&amp;#039;#default_value&amp;#039;&lt;/code&gt; attribute instead. Don't put values from  &lt;code&gt;$form_state['values']&lt;/code&gt; (or &lt;code&gt;$_POST&lt;/code&gt;) here! FormsAPI will deal with that for you; only put the &lt;strong&gt;original&lt;/strong&gt; value of the field here.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;One great advantages of this system is that the explicitly named keys make deciphering the form element much easier.&lt;/p&gt;
+&lt;p&gt;Let's take a look at a working piece of code using the API:&lt;/p&gt;
+&lt;div class=&quot;codeblock&quot;&gt;
+			&lt;p&gt;&lt;code&gt;&lt;font color=&quot;#000000&quot;&gt; &lt;font color=&quot;#0000BB&quot;&gt;&amp;lt;?php&lt;br /&gt;
+              &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;function &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;test_form&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$form_state&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;) {&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;font color=&quot;#FF8000&quot;&gt;// Access log settings:&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$options &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;= array(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'1' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;t&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'Enabled'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;), &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'0' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;t&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'Disabled'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;));&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$form&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;[&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'access'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;] = array(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&amp;nbsp; '#type' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'fieldset'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;'#title' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;t&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'Access log settings'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;), &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;'#tree' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;TRUE&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;,&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;/font&gt;&lt;/code&gt;&lt;code&gt;&lt;font color=&quot;#000000&quot;&gt;&lt;font color=&quot;#007700&quot;&gt;);&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$form&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;[&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'access'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;][&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'log'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;] = array(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;'#type' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'radios'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;'#title' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;t&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'Log'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;), &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;'#default_value' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt;&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;variable_get&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'log'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;0&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;), &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;'#options' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$options&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;'#description' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;t&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'The log.'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;),&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;);&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$period &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;= &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;drupal_map_assoc&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(array(&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;3600&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;10800&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;21600&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;32400&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;43200&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;86400&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;172800&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;259200&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;604800&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;1209600&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;2419200&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;4838400&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;9676800&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;), &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'format_interval'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;);&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$form&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;[&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'access'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;][&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'timer'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;] = array(&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'#type' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'select'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;'#title' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;t&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'Discard logs older than'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;), &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;'#default_value' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;variable_get&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'timer'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;259200&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;), &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;'#options' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$period&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;'#description' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;t&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'The timer.'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;),&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;);&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;font color=&quot;#FF8000&quot;&gt;// Description&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$form&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;[&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'details'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;] = array(&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'#type' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'fieldset'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;'#title' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;t&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'Details'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;), &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;'#collapsible' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;TRUE&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+&amp;nbsp; &amp;nbsp;&amp;nbsp;'#collapsed' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;TRUE,&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;);&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$form&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;[&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'details'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;][&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'description'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;] = array(&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'#type' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'textarea'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;'#title' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;t&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'Describe it'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;), &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;'#default_value' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt;&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;variable_get&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'description'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;''&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;), &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;'#cols' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;60&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;'#rows' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;5&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;'#description' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;t&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'Log description.'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;),&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;);&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$form&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;[&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'details'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;][&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'admin'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;] = array(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;'#type' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'checkbox'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;'#title' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;t&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'Only admin can view'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;), &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;'#default_value' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;variable_get&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'admin'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;0&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;),&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;);&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$form&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;[&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'name'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;] = array(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;'#type' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'textfield'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;'#title' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;t&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'Name'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;), &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;'#size' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;30&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;'#maxlength' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;64&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;'#description' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;t&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'Enter the name for this group of settings'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;),&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;);&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$form&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;[&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'hidden'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;] = array(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'#type' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'value'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'#value' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'is_it_here'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;);&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$form&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;[&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'submit'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;] = array(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'#type' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'submit'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'#value' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;t&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'Save'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;));&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;return &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$form&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;;&lt;br /&gt;
+      }&lt;br /&gt;
+&lt;br /&gt;
+&lt;font color=&quot;#007700&quot;&gt;function &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;test_page&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;() {&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;return &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;drupal_get_form&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'test_form'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;)&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;;&lt;br /&gt;
+      }&lt;br /&gt;
+
+&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;?&amp;gt;&lt;/font&gt; &lt;/font&gt;&lt;/code&gt;&lt;/p&gt;
+&lt;/div&gt;
+&lt;p&gt;This example demonstrates how form elements can be built in a hierarchical fashion by expanding and layering the form array.  There are two functions involved - the function that builds the form, and another that renders the form using &lt;code&gt;drupal_get_form()&lt;/code&gt;. Note that the form builder function always takes &lt;code&gt;$form_state&lt;/code&gt; as its first argument, though for basic usage (as here) it is not used. Also note that the test_page() function that renders the form is returning the rendered HTML output, which is what you would need to do if test_page() is the page callback from a hook_menu() implementation, for example.&lt;/p&gt;
+&lt;p&gt;Notice that the first layer is made up of two form groups, 'access', and 'details', and that inside each of these groups, one layer down, are some individual form elements. Order of construction is important here, as the form building code will default to the constructed order of the &lt;code&gt;$form&lt;/code&gt; array when it builds the form (this can be overridden, and will be discussed later in the custom theming section). &lt;/p&gt;
+&lt;p&gt;For form groups, the &lt;code&gt;&amp;#039;#type&amp;#039;&lt;/code&gt; parameter is set to &lt;code&gt;&amp;#039;fieldset&amp;#039;&lt;/code&gt;, and notice how the &lt;code&gt;&amp;#039;details&amp;#039;&lt;/code&gt; form group is made into a collapsed form group with the addition of a few attributes.&lt;/p&gt;
+&lt;p&gt;All groups/elements are been built into the master &lt;code&gt;$form&lt;/code&gt; array by the builder function.&lt;/p&gt;
+&lt;p&gt;The &lt;code&gt;drupal_get_form&lt;/code&gt; function is the &amp;quot;key&amp;quot; function in the Forms API. Note that in its basic usage, it takes just one argument, a string which
+is both the form ID and also the name of the function that builds the &lt;code&gt;$form&lt;/code&gt; array. Because the form ID is generally also the name of a function, it must be a valid PHP variable name. It should start with a letter or underscore, followed by any number of letters, numbers, or underscores; spaces and hyphens are not allowed. &lt;code&gt;drupal_get_form&lt;/code&gt; can take optional additional arguments, which will be simply passed on to the &lt;code&gt;$form&lt;/code&gt; builder function.&lt;/p&gt;
+
+
+&lt;code&gt;drupal_get_form&lt;/code&gt; does the following:&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;Starts the entire form-building process by getting the  &lt;code&gt;$form&lt;/code&gt; from the builder function&lt;/li&gt;
+  &lt;li&gt;Translates the &lt;code&gt;$form['name']&lt;/code&gt; items into actual form elements&lt;/li&gt;
+  &lt;li&gt;Performs any validation and &amp;quot;clean-up&amp;quot; that needs to be done, and calls custom validation functions if declared&lt;/li&gt;
+  &lt;li&gt;Submits the form if a submit function is declared, and the form has been submitted&lt;/li&gt;
+  &lt;li&gt;Calls any custom theming functions that have been declared&lt;/li&gt;
+  &lt;li&gt;Returns an HTML string which contains the actual form.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;For more detailed information, also see the API page for &lt;code&gt;drupal_get_form()&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;An important thing to note:&lt;/em&gt; notice that &lt;code&gt;$form[&amp;#039;access&amp;#039;]&lt;/code&gt; has a &lt;code&gt;&amp;#039;#tree&amp;#039; =&amp;gt; TRUE&lt;/code&gt; attribute. this setting retains the full tree structure for all elements under it when it is passed to &lt;code&gt;$form_state['values']&lt;/code&gt;. you must explicitly declare this anywhere you wish to retain an array's full hierarchy when it is passed.&lt;/p&gt;
+
+&lt;h2&gt;Theming Forms&lt;/h2&gt;
+&lt;p&gt;The API makes custom theming of all forms (including those found in core) possible. This custom theming becomes possible when all hard coded theming elements have been abstracted, so that they can be overridden at time of form generation. The abstraction is accomplished using one of the following methods:&lt;/p&gt;
+&lt;ol&gt;
+  &lt;li&gt;Adding &lt;code&gt;'#theme'&lt;/code&gt; attributes to the form and/or elements. This allows you to specify which theme function will be used to render the form or elements, overriding the default theming function.&lt;/li&gt;
+  &lt;li&gt;Including any markup directly as an element in the $form array:
+    &lt;ul&gt;
+      &lt;li&gt;There are &lt;code&gt;&amp;#039;#prefix&amp;#039;&lt;/code&gt; and &lt;code&gt;&amp;#039;#suffix&amp;#039;&lt;/code&gt; attributes, and these will place the declared markup either before or after the form element in question. for example:
+        &lt;div class=&quot;codeblock&quot;&gt;&lt;code&gt;&lt;font color=&quot;#000000&quot;&gt; &lt;font color=&quot;#0000BB&quot;&gt;&amp;lt;?php&lt;br /&gt;
+          $form&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;[&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'access'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;] = array(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+&amp;nbsp;          '#type' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'fieldset'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;'#title' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;t&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'Access log settings'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;), &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;'#prefix' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'&amp;lt;div class=&amp;quot;foo&amp;quot;&amp;gt;'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;'#suffix' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'&amp;lt;/div&amp;gt;',&lt;br /&gt;
+&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;);&lt;br /&gt;
+          &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;?&amp;gt;&lt;/font&gt; &lt;/font&gt; &lt;/code&gt;&lt;/div&gt;
+        &lt;p&gt;...will place the div tags before and after the entire form group (meaning the form elements of the group will also be enclosed in the div). if you were to put those attributes in one of the form elements inside that form group, then they would only wrap that particular element, etc.&lt;/p&gt;
+      &lt;/li&gt;
+      &lt;li&gt;There is a &lt;code&gt;&amp;#039;#markup&amp;#039;&lt;/code&gt; type which you can place anywhere in the form, and its value will be output directly in its specified location in the forms hierarchy when the form is rendered. example:&lt;br /&gt;
+        &lt;br /&gt;
+        &lt;div class=&quot;codeblock&quot;&gt;&lt;code&gt;&lt;font color=&quot;#000000&quot;&gt; &lt;font color=&quot;#0000BB&quot;&gt;&amp;lt;?php&lt;br /&gt;
+          $form&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;[&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'div_tag'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;] = array(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'#type' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'markup'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'#value' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'&amp;lt;div class=&amp;quot;foo&amp;quot;&amp;gt;'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;);&lt;br /&gt;
+          &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;?&amp;gt;&lt;/font&gt; &lt;/font&gt; &lt;/code&gt;&lt;/div&gt;
+        &lt;p&gt;This markup form element can then be accessed/altered through its name in the array, 'div_tag'&lt;/p&gt;
+        &lt;p&gt;&lt;em&gt;NOTE:&lt;/em&gt; it's not necessary to explicitly declare the type as markup, since type will default to markup if none is declared.&lt;/p&gt;
+      &lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;Break out any markup into a separate theme function. This is the preferred method if the markup has any degree of complication. it is accomplished by creating a theme function with &lt;em&gt;theme_&lt;/em&gt; prepended to the name of the form ID that is to be themed. in cases where you want to use the same theming function for more than one form, you can include the optional callback arg in &lt;code&gt;drupal_get_form&lt;/code&gt;--in which case the third arg of &lt;code&gt;drupal_get_form&lt;/code&gt; will be a string containing the name of the callback function which the form building code will call, and the theming function will be &lt;em&gt;theme_&lt;/em&gt; prepended to the name of the callback.
+    &lt;p&gt;example:&lt;/p&gt;
+    &lt;p&gt;For our above form, we could create a custom theming function as follows:&lt;/p&gt;
+    &lt;div class=&quot;codeblock&quot;&gt;&lt;code&gt;&lt;font color=&quot;#000000&quot;&gt; &lt;font color=&quot;#0000BB&quot;&gt;&amp;lt;?php&lt;br /&gt;
+      &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;function &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;theme_test_form&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$form&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;) {&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$output &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;= &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;''&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$output &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;.= &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;drupal_render&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$form&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;[&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'name'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;]);&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$output &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;.= &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'&amp;lt;div class=&amp;quot;foo&amp;quot;&amp;gt;'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$output &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;.= &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;drupal_render&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$form&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;[&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'access'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;]);&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$output &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;.= &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'&amp;lt;div class=&amp;quot;bar&amp;quot;&amp;gt;'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$output &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;.= &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;drupal_render&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$form&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;[&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'details'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;]);&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$output &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;.= &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'&amp;lt;/div&amp;gt;&amp;lt;/div&amp;gt;'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;;&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$output &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;.= &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;drupal_render&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$form&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;);&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;return &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$output&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;;&lt;br /&gt;
+      }&lt;br /&gt;
+    &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;?&amp;gt;&lt;/font&gt; &lt;/font&gt; &lt;/code&gt;&lt;/div&gt;
+    &lt;p&gt;A few things to note:&lt;/p&gt;
+    &lt;ol&gt;
+      &lt;li&gt;The theme function has one argument, which is the form array that it will theme&lt;/li&gt;
+      &lt;li&gt;You build and return an output string just as you would do in a regular theming function&lt;/li&gt;
+      &lt;li&gt;Form elements are rendered using the &lt;code&gt;drupal_render&lt;/code&gt; function&lt;/li&gt;
+      &lt;li&gt;If you call &lt;code&gt;drupal_render&lt;/code&gt; and pass it an array of elements (as in a fieldset), it will render all the elements in the passed array, in the order in which they were built in the form array.&lt;/li&gt;
+      &lt;li&gt;While the default order of rendering for a form is the order in which it was built, you can override that in the theme function by calling &lt;code&gt;drupal_render&lt;/code&gt; for any element in the place where you would like it to be rendered. In the above example, this was done with &lt;code&gt;$form[&amp;#039;name&amp;#039;]&lt;/code&gt;.&lt;/li&gt;
+      &lt;li&gt;The rendering code keeps track of which elements have been rendered, and will only allow them to be rendered once. Notice that &lt;code&gt;drupal_render&lt;/code&gt; is called for the entire form array at the very end of the theming function, but it will only render the remaining unrendered element, which in this case is the submit button. calling &lt;code&gt;drupal_render($form)&lt;/code&gt; is a common way to end a theming function, as it will then render any submit buttons and/or hidden fields that have been declared in the form in a single call.&lt;/li&gt;
+    &lt;/ol&gt;
+  &lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;h2&gt;Validating Forms&lt;/h2&gt;
+&lt;p&gt;The form API has general form validation which it performs on all submitted forms. If there is additional validation you wish to perform on a submitted form, you can create a validation function. the name of the validation function is the form ID with &lt;em&gt;_validate&lt;/em&gt; appended to it. the function has two args: &lt;code&gt;$form&lt;/code&gt; and &lt;code&gt;$form_state&lt;/code&gt;. &lt;code&gt;$form&lt;/code&gt; is the form array of the executed form, and &lt;code&gt;$form_state['values']&lt;/code&gt; contains the form values which you may perform validation on.  (Note - in more advanced usage, several forms may share a _validate or _submit function - so if the form's ID is needed, it can be retrieved from &lt;code&gt;$form['form_id']['#value']&lt;/code&gt;, or &lt;code&gt;$form_state['values']['form_id']&lt;/code&gt;.)&lt;/p&gt;
+&lt;p&gt;Here's an example validation function for our example code:&lt;/p&gt;
+&lt;div class=&quot;codeblock&quot;&gt;&lt;code&gt;&lt;font color=&quot;#000000&quot;&gt; &lt;font color=&quot;#0000BB&quot;&gt;&amp;lt;?php&lt;br /&gt;
+  &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;function &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;test_form_validate&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$form&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;&amp;amp;$form_state&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;) {&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;if (&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$form_state['values']&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;[&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'name'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;] == &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;''&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;) {&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;form_set_error&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;''&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;t&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'You must select a name for this group of settings.'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;));&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;}&lt;br /&gt;
+  }&lt;br /&gt;
+&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;?&amp;gt;&lt;/font&gt; &lt;/font&gt; &lt;/code&gt;&lt;/div&gt;
+&lt;h2&gt;Submitting Forms&lt;/h2&gt;
+&lt;p&gt;The normal method of submitting forms with the API is through the use of a form submit function. This has the same naming convention and arguments as the validation function, except &lt;em&gt;_submit&lt;/em&gt; is appended instead. Any forms which are submitted from a button of &lt;code&gt;type =&amp;gt; &amp;#039;submit&amp;#039;&lt;/code&gt; will be passed to their corresponding submit function if it is available. &lt;/p&gt;
+&lt;p&gt;example:&lt;/p&gt;
+&lt;div class=&quot;codeblock&quot;&gt;&lt;code&gt;&lt;font color=&quot;#000000&quot;&gt; &lt;font color=&quot;#0000BB&quot;&gt;&amp;lt;?php&lt;br /&gt;
+  &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;function &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;test_form_submit&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$form&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;&amp;amp;$form_state&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;) {&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;db_query&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;&amp;quot;INSERT INTO {table} (name, log, hidden) VALUES ('%s', %d, '%s')&amp;quot;&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$form_state['values']&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;[&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'name'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;], &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$form_state['values']&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;[&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'access'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;][&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'log'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;],&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;$form_state['values']&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;[&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'hidden'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;]);&lt;br /&gt;
+&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;drupal_set_message&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;t&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'Your form has been saved.'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;));&lt;br /&gt;
+}&lt;br/&gt;&lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;?&amp;gt;&lt;/font&gt; &lt;/font&gt; &lt;/code&gt;&lt;/div&gt;
+&lt;p&gt;a few things to note: &lt;/p&gt;
+&lt;ol&gt;
+  &lt;li&gt;A submit function is called only if a submit button was present and exists in the $_POST, and validation did not fail.
+  &lt;/li&gt;
+  &lt;li&gt;The &lt;code&gt;$form_state['values']&lt;/code&gt; array will not usually have the same hierarchical structure as the constructed &lt;code&gt;$form&lt;/code&gt; array (due to the flattening discussed previously), so be aware of what arrays have been flattened, and what arrays have retained their hierarchy by use of the &lt;code&gt;tree =&amp;gt; TRUE&lt;/code&gt; attribute. notice above that 'statistics_enable_access_log' belongs to a tree'd array, and the full array structure must be used to access the value.&lt;/li&gt;
+  &lt;li&gt;If a form has a submit function, then hidden form values are not needed. Instead, any values that you need to pass to &lt;code&gt;$form_state['values']&lt;/code&gt; can be declared in the &lt;code&gt;$form&lt;/code&gt; array as such:&lt;br /&gt;
+    &lt;br /&gt;
+    &lt;div class=&quot;codeblock&quot;&gt;&lt;code&gt;&lt;font color=&quot;#000000&quot;&gt; &lt;font color=&quot;#0000BB&quot;&gt;&amp;lt;?php&lt;br /&gt;
+      $form&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;[&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'foo'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;] = array(&lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'#type' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'value'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;, &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'#value' &lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;=&amp;gt; &lt;/font&gt;&lt;font color=&quot;#DD0000&quot;&gt;'bar'&lt;/font&gt;&lt;font color=&quot;#007700&quot;&gt;)&lt;br /&gt;
+    &lt;/font&gt;&lt;font color=&quot;#0000BB&quot;&gt;?&amp;gt;&lt;/font&gt; &lt;/font&gt; &lt;/code&gt;&lt;/div&gt;
+    &lt;p&gt;This is accessed in &lt;code&gt;$form_state['values'][&amp;#039;foo&amp;#039;]&lt;/code&gt;, with a value of &lt;em&gt;bar&lt;/em&gt;. This method is preferred because the values are not sent to the browser.&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;To determine where the user should be sent after the form is processed, the _submit function can place a path or URL in &lt;code&gt;$form_state['redirect']&lt;/code&gt; which will be the target of a drupal_goto; every form is redirected after a submit. If you store nothing in &lt;code&gt;$form_state['redirect']&lt;/code&gt;, the form will simply be redirected to itself after a submit. It is polite to use &lt;code&gt;&lt;font color=&quot;#0000BB&quot;&gt;drupal_set_message()&lt;/font&gt;&lt;/code&gt; to explain to the user that the submission was successful.
+  &lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;h2&gt;Understanding the Flow&lt;/h2&gt;
+&lt;p&gt;An important concept with Forms API compared to using raw HTML forms (as in Drupal 4.6 and before) is that the &lt;code&gt;&lt;font color=&quot;#0000BB&quot;&gt;drupal_get_form()&lt;/font&gt;&lt;/code&gt; function handles both presenting and responding to the form. What this means is that the $form array you construct in your function will be built first when the form is presented, and again when the form is submitted.&lt;/p&gt;
+&lt;p&gt;The practical upshot to this is that many developers immediately find themselves asking the question of &lt;em&gt;&quot;where does my data get stored?&quot;&lt;/em&gt;. The answer is simply that it doesn't. You put your $form data together, perhaps loading your object from the database and filling in #default_values, the form builder then checks this against what was posted. What you gain from this, however, is that the FormsAPI can deal with your data securely. Faking a POST is much harder since it won't let values that weren't actually on the form come through to the $form_state['values'] in your submit function, and in your 'select' types, it will check to ensure that the value actually existed in the select and reject the form if it was not. In addition, Drupal adds, by default, a security token to each form that will protect against cross-site forgery.
+&lt;/body&gt;
+&lt;/html&gt;
+</pre></div></div>
+
+<section class="comments comment-wrapper">
+          <h2 class="title">Comments</h2>
+      
+  <a id="comment-1248"></a>
+<div class="comment clearfix">
+  
+  
+    <h3><a href="/web/20150924130824/https://api.drupal.org/comment/1248#comment-1248" class="permalink" rel="bookmark">How to show above form in tpl file ?</a></h3>
+  
+  <div class="submitted">
+        <span class="username">rashmi2101</span> commented <time pubdate datetime="2010-03-29T07:34:44+00:00">March 29, 2010 at 7:34am</time>  </div>
+
+  <div class="content">
+    <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even"><p>Hi,</p>
+<p>Can someone please explain how to show above test form in a tpl file by rendering each fields separately ?</p>
+</div></div></div>      </div>
+
+  <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/web/20150924130824/https://api.drupal.org/user/login?destination=node/14724%23comment-form">Log in</a> or <a href="/web/20150924130824/https://api.drupal.org/user/register?destination=node/14724%23comment-form">register</a> to post comments</span></li>
+</ul></div>
+<a id="comment-1253"></a>
+<div class="comment clearfix">
+  
+  
+    <h3><a href="/web/20150924130824/https://api.drupal.org/comment/1253#comment-1253" class="permalink" rel="bookmark">drupal_get_form(form_id)</a></h3>
+  
+  <div class="submitted">
+        <span class="username">rahim_vindhani</span> commented <time pubdate datetime="2010-03-29T09:31:30+00:00">March 29, 2010 at 9:31am</time>  </div>
+
+  <div class="content">
+    <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even"><p>drupal_get_form(form_id)</p>
+</div></div></div>      </div>
+
+  <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/web/20150924130824/https://api.drupal.org/user/login?destination=node/14724%23comment-form">Log in</a> or <a href="/web/20150924130824/https://api.drupal.org/user/register?destination=node/14724%23comment-form">register</a> to post comments</span></li>
+</ul></div>
+
+  </section>
+  </div>
+  </div>
+</div>
+  </div>
+</div>
+                  </div> <!-- /#content -->
+
+      </div> <!-- /#column-left -->
+
+              <div id="aside" role="complementary">
+          <div id="aside-region">
+              <div class="region region-sidebar-second">
+    <div id="search" class="block block-api">
+<div class="block-inner">
+    <h2>Search Drupal 6</h2>
+  
+  <div class="content">
+    <form class="api-search-form" action="/web/20150924130824/https://api.drupal.org/api/drupal/developer%21topics%21forms_api.html/6" method="post" id="api-search-form" accept-charset="UTF-8"><div><div class="form-item form-type-textfield form-item-search">
+  <label for="edit-search">Function, file, or topic <span class="form-required" title="This field is required.">*</span></label>
+ <input class="api-search-keywords form-text required form-autocomplete" type="text" id="edit-search" name="search" value="" size="60" maxlength="128"/><input type="hidden" id="edit-search-autocomplete" value="https://api.drupal.org/?q=api/search/autocomplete/19" disabled="disabled" class="autocomplete"/>
+<div class="description">Partial match search is supported</div>
+</div>
+<input type="submit" id="edit-submit" name="op" value="Search" class="form-submit"/><input type="hidden" name="form_build_id" value="form-0Lwix8e9ZZTyK9nqkc7pFGzA_ZV0C6AujzVD0JReqgg"/>
+<input type="hidden" name="form_id" value="api_search_form"/>
+</div></form>  </div>
+  </div>
+</div>
+<div id="block-api-navigation" class="block block-api">
+<div class="block-inner">
+    <h2>API Navigation</h2>
+  
+  <div class="content">
+    <div class="item-list"><ul><li class="first"><a href="drupal6-api_drupal_6.html">Drupal 6</a></li>
+<li><a href="drupal6-api_drupal_groups_6.html">Topics</a></li>
+<li><a href="drupal6-api_drupal_classes_6.html">Classes</a></li>
+<li><a href="drupal6-api_drupal_functions_6.html">Functions</a></li>
+<li><a href="drupal6-api_drupal_files_6.html">Files</a></li>
+<li><a href="drupal6-api_drupal_constants_6.html">Constants</a></li>
+<li class="last"><a href="drupal6-api_drupal_globals_6.html">Globals</a></li>
+</ul></div>  </div>
+  </div>
+</div>
+  </div>
+          </div> <!-- /#column-right-region -->
+        </div> <!-- /#column-right -->
+      
+          </div> <!-- /#page-inner -->
+  </div> <!-- /#page -->
+
+  <div id="footer" role="contentinfo">
+    <div id="footer-inner" class="container-12 clearfix">
+              <div id="footer-region">
+          <div id="footer-region-inner" class="clearfix">
+              <div class="region region-footer">
+    <div class="doormat clearfix"><h4 class="element-invisible">News Items</h4><ul class="drupal-news"><li class="0 first"><a href="#">Drupal News</a></li>
+<li class="1"><a href="#" title="News from Drupal community members">Planet Drupal</a></li>
+<li class="2"><a href="#" title="News from association.drupal.org">Association News</a></li>
+<li class="3"><a href="#" title="Drupal on social media">Social Media Directory</a></li>
+<li class="4"><a href="#" title="Advisories from the security team">Security Announcements</a></li>
+<li class="5 last"><a href="#" title="Drupal Jobs">Jobs</a></li>
+</ul><h4 class="element-invisible">Our Community</h4><ul class="community"><li class="0 first"><a href="#">Community</a></li>
+<li class="1"><a href="#" title="Learn how to contribute to the Drupal project">Getting Involved</a></li>
+<li class="2"><span><a href="#" title="People and organizations offering Drupal services">Services</a>, <a href="#" title="People and organizations offering Drupal training">Training</a> &amp; <a href="#" title="Organizations offering Drupal hosting">Hosting</a></span></li>
+<li class="3"><a href="#" title="groups.drupal.org">Groups &amp; Meetups</a></li>
+<li class="4"><a href="#" title="Upcoming and past DrupalCons">DrupalCon</a></li>
+<li class="5 last"><a href="#" title="Drupal Code of Conduct">Code of Conduct</a></li>
+</ul><h4 class="element-invisible">Online Documentation</h4><ul class="get-started"><li class="0 first"><a href="#">Get Started</a></li>
+<li class="1"><a href="#" title="Guidebooks and documentation for working with Drupal">Documentation Home</a></li>
+<li class="2"><a href="#" title="Guide for installing Drupal">Installation Guide</a></li>
+<li class="3"><a href="#" title="Guide for building and extending Drupal sites">Site Building Guide</a></li>
+<li class="4"><a href="#" title="Drupal support options">Support</a></li>
+<li class="5 last"><a href="#" title="Drupal API Reference">api.drupal.org</a></li>
+</ul><h4 class="element-invisible">Drupal Code Base</h4><ul class="download-extend"><li class="0 first"><a href="#">Download &amp; Extend</a></li>
+<li class="1"><a href="#" title="Download the latest version of the Drupal software">Drupal Core</a></li>
+<li class="2"><a href="#" title="Download add-on features and functionality">Modules</a></li>
+<li class="3"><a href="#" title="Download pre-designed styles for Drupal">Themes</a></li>
+<li class="4 last"><a href="#" title="Download a pre-packaged Drupal site">Distributions</a></li>
+</ul><h4 class="element-invisible">Governance of Community</h4><ul class="about"><li class="0 first"><a href="#">About</a></li>
+<li class="1"><a href="#" title="Our committment to accessibility">Web accessibility</a></li>
+<li class="2"><a href="#" title="About the Drupal Association">The Drupal Association</a></li>
+<li class="3"><a href="#" title="About Drupal.org">About Drupal.org</a></li>
+<li class="4"><a href="#" title="Drupal.org Terms of Service">Terms of Service</a></li>
+<li class="5 last"><a href="#" title="Drupal.org Privacy Policy">Privacy Policy</a></li>
+</ul></div><div id="block-block-3" class="block block-block">
+<div class="block-inner">
+    
+  <div class="content">
+    <p>All source code and documentation on this site is released under the terms of the <a href="#">GNU General Public License, version 2 and later</a>. <a href="#">Drupal</a> is a <a href="#">registered trademark</a> of <a href="#">Dries Buytaert</a>.</p>
+  </div>
+  </div>
+</div>
+  </div>
+          </div> <!-- /#footer-region-inner -->
+        </div> <!-- /#footer-region -->
+          </div> <!-- /#footer-inner -->
+  </div> <!-- /#footer -->
+  <script src="assets/js/consolidated.js"></script>
+</body>
+</html>
+<!--
+     FILE ARCHIVED ON 13:08:24 Sep 24, 2015 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 11:11:15 Jan 15, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+-->
+<!--
+playback timings (ms):
+  captures_list: 0.729
+  exclusion.robots: 0.066
+  exclusion.robots.policy: 0.056
+  esindex: 0.011
+  cdx.remote: 5.222
+  LoadShardBlock: 296.371 (3)
+  PetaboxLoader3.resolve: 282.524 (2)
+  PetaboxLoader3.datanode: 336.853 (4)
+  load_resource: 388.763
+-->

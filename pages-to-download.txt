@@ -1,0 +1,34 @@
+# Drupal 6 Documentation Pages to Download
+# Add URLs to this file, one per line
+# Lines starting with # are comments
+
+## The script accepts ANY of these formats - just paste what you have!
+
+## Format 1: Full archive.org URL
+# https://web.archive.org/web/20150924130824/https://api.drupal.org/api/drupal/includes!common.inc/6
+
+## Format 2: Broken link from browser (copy the href directly from DevTools or address bar)
+# /web/20160322030204/https://api.drupal.org/api/drupal/includes!common.inc/6
+
+## Format 3: Clean Drupal.org URL (without archive wrapper)
+# https://api.drupal.org/api/drupal/includes!database.inc/6
+
+## Format 4: Partial path (just the end part)
+# includes!common.inc/6
+
+## Format 5: Even with file:// prefix or local path (will be stripped)
+# file:///Volumes/Campfire/Sites/drupal6-docs/offline-archive/...
+# /web/20160322030204/https://api.drupal.org/api/drupal/includes!menu.inc/6
+
+## ===== ADD YOUR URLs BELOW THIS LINE =====
+
+
+# Test URL - Drupal 6 common.inc file documentation
+https://web.archive.org/web/20150924130824/https://api.drupal.org/api/drupal/includes!common.inc/6
+file:///web/20160322030204/https://api.drupal.org/api/drupal/includes%21menu.inc/group/menu/6
+file:///web/20160322030204/https://api.drupal.org/api/drupal/includes%21module.inc/group/hooks/6
+file:///web/20160322030204/https://api.drupal.org/api/drupal/includes%21form.inc/group/form_api/6
+file:///web/20160322030204/https://api.drupal.org/api/drupal/modules%21node%21node.module/group/node_access/6
+file:///web/20160322030204/https://api.drupal.org/api/drupal/includes%21theme.inc/group/themeable/6
+file:///Volumes/Campfire/Sites/drupal6-docs/offline-archive/drupal6-api_drupal_6.html
+file:///web/20150906123841/https://api.drupal.org/api/drupal/includes%21database.inc/group/schemaapi/6

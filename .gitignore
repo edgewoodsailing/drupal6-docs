@@ -1,0 +1,55 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+ENV/
+.venv
+
+# Python virtual environment (if created with different name)
+pythonenv/
+python-env/
+
+# SQLite databases (runtime data)
+# Note: url-registry.db is tracked - it's essential metadata for the archive
+*.db-journal
+*.sqlite
+*.sqlite3
+# Exclude backup databases but keep the main one
+url-registry.db.backup*
+
+# Temporary files
+temp-downloads/
+*.tmp
+*.temp
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+.claude/
+.cursor/
+
+# Log files
+*.log
+
+# Backup files
+*.bak
+*.backup

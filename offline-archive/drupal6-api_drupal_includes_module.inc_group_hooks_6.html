@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+
+<html dir="ltr" version="XHTML+RDFa 1.0" xml:lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head profile="http://www.w3.org/1999/xhtml/vocab">
+<meta content="true" name="HandheldFriendly"/>
+<meta content="width=device-width" name="viewport"/>
+<meta content="width" name="MobileOptimized"/>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<meta content="Drupal 7 (http://drupal.org)" name="Generator"/>
+<title>Hooks | module.inc | Drupal 6 | Drupal API</title>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+jQuery.extend(Drupal.settings, {"basePath":"\/","pathPrefix":"","ajaxPageState":{"theme":"bluecheese","theme_token":"qnguMnu-ibckP88PlbuE43dF1eOJNGPDvF9qM_IeUqg","js":{"misc\/jquery.js":1,"misc\/jquery.once.js":1,"misc\/drupal.js":1,"misc\/jquery.cookie.js":1,"misc\/jquery.form.js":1,"misc\/ajax.js":1,"sites\/all\/modules\/codefilter\/codefilter.js":1,"sites\/all\/modules\/drupalorg_crosssite\/js\/jquery.timeago.js":1,"sites\/all\/modules\/drupalorg_crosssite\/js\/drupalorg_crosssite.js":1,"sites\/all\/modules\/views\/js\/base.js":1,"misc\/progress.js":1,"sites\/all\/modules\/google_analytics\/googleanalytics.js":1,"sites\/all\/modules\/views\/js\/ajax_view.js":1,"0":1,"misc\/autocomplete.js":1,"sites\/all\/themes\/bluecheese\/js\/bluecheese.js":1},"css":{"modules\/system\/system.base.css":1,"modules\/system\/system.menus.css":1,"modules\/system\/system.messages.css":1,"modules\/system\/system.theme.css":1,"sites\/all\/modules\/api\/api.css":1,"sites\/all\/modules\/codefilter\/codefilter.css":1,"modules\/comment\/comment.css":1,"modules\/field\/theme\/field.css":1,"sites\/all\/modules\/logintoboggan\/logintoboggan.css":1,"modules\/node\/node.css":1,"modules\/search\/search.css":1,"modules\/user\/user.css":1,"sites\/all\/modules\/views\/css\/views.css":1,"sites\/all\/modules\/ctools\/css\/ctools.css":1,"sites\/all\/themes\/bluecheese\/css\/styles.css":1}},"views":{"ajax_path":"\/views\/ajax","ajaxViews":{"views_dom_id:c10ea036ec2b9db005556d666bad86d4":{"view_name":"api_references","view_display_id":"block_related_topics","view_args":"14290","view_path":"api\/drupal\/includes!module.inc\/group\/hooks\/6","view_base_path":null,"view_dom_id":"c10ea036ec2b9db005556d666bad86d4","pager_element":0},"views_dom_id:55f93e9d7172a4fde7f8a8b0460f00e3":{"view_name":"api_references","view_display_id":"block_items_in_group","view_args":"19\/hooks\/function","view_path":"api\/drupal\/includes!module.inc\/group\/hooks\/6","view_base_path":null,"view_dom_id":"55f93e9d7172a4fde7f8a8b0460f00e3","pager_element":0},"views_dom_id:5771fc5e1019352f3b3c6837aabbc11c":{"view_name":"api_references","view_display_id":"block_items_in_group","view_args":"19\/hooks\/constant","view_path":"api\/drupal\/includes!module.inc\/group\/hooks\/6","view_base_path":null,"view_dom_id":"5771fc5e1019352f3b3c6837aabbc11c","pager_element":0},"views_dom_id:7037f27539767997950442da860351cb":{"view_name":"api_references","view_display_id":"block_items_in_group","view_args":"19\/hooks\/global","view_path":"api\/drupal\/includes!module.inc\/group\/hooks\/6","view_base_path":null,"view_dom_id":"7037f27539767997950442da860351cb","pager_element":0},"views_dom_id:9d240192d49b88cbc43d19670cf4009d":{"view_name":"api_references","view_display_id":"block_items_in_group","view_args":"19\/hooks\/class","view_path":"api\/drupal\/includes!module.inc\/group\/hooks\/6","view_base_path":null,"view_dom_id":"9d240192d49b88cbc43d19670cf4009d","pager_element":0},"views_dom_id:e3fdd22d9beb1ecac4935de14027e2ba":{"view_name":"api_references","view_display_id":"block_items_in_group","view_args":"19\/hooks\/interface","view_path":"api\/drupal\/includes!module.inc\/group\/hooks\/6","view_base_path":null,"view_dom_id":"e3fdd22d9beb1ecac4935de14027e2ba","pager_element":0},"views_dom_id:ec8b82948252bc72385f7a2f9c01a38d":{"view_name":"api_references","view_display_id":"block_items_in_group","view_args":"19\/hooks\/trait","view_path":"api\/drupal\/includes!module.inc\/group\/hooks\/6","view_base_path":null,"view_dom_id":"ec8b82948252bc72385f7a2f9c01a38d","pager_element":0},"views_dom_id:15e4e763d2902e4a3f66f1c1ad3cc17f":{"view_name":"api_references","view_display_id":"block_items_in_group","view_args":"19\/hooks\/file","view_path":"api\/drupal\/includes!module.inc\/group\/hooks\/6","view_base_path":null,"view_dom_id":"15e4e763d2902e4a3f66f1c1ad3cc17f","pager_element":0},"views_dom_id:1b910e1b372b8170be392e6a362867fd":{"view_name":"api_references","view_display_id":"block_items_in_group","view_args":"19\/hooks\/group","view_path":"api\/drupal\/includes!module.inc\/group\/hooks\/6","view_base_path":null,"view_dom_id":"1b910e1b372b8170be392e6a362867fd","pager_element":0}}},"googleanalytics":{"trackOutbound":1,"trackMailto":1,"trackDownload":1,"trackDownloadExtensions":"7z|aac|arc|arj|asf|asx|avi|bin|csv|doc(x|m)?|dot(x|m)?|exe|flv|gif|gz|gzip|hqx|jar|jpe?g|js|mp(2|3|4|e?g)|mov(ie)?|msi|msp|pdf|phps|png|ppt(x|m)?|pot(x|m)?|pps(x|m)?|ppam|sld(x|m)?|thmx|qtm?|ra(m|r)?|sea|sit|tar|tgz|torrent|txt|wav|wma|wmv|wpd|xls(x|m|b)?|xlt(x|m)|xlam|xml|z|zip"},"urlIsAjaxTrusted":{"\/api\/drupal\/includes%21module.inc\/group\/hooks\/6":true}});
+//--><!]]>
+</script>
+<link href="assets/css/consolidated.css" rel="stylesheet"/>
+<link href="assets/images/favicon.ico" rel="icon"/>
+</head>
+<body class="html not-front not-logged-in one-sidebar sidebar-second page-api page-api-drupal page-api-drupal-includesmoduleinc page-api-drupal-includesmoduleinc-group page-api-drupal-includesmoduleinc-group-hooks page-api-drupal-includesmoduleinc-group-hooks- page-api-drupal-includesmoduleinc-group-hooks-6 drupalorg-site-api">
+<div id="skip-link">
+<a class="element-invisible element-focusable" href="#content">Skip to main content</a>
+<a class="element-invisible element-focusable" href="#search-block-form">Skip to search</a>
+</div>
+<div id="nav-header">
+<nav class="container-12" id="navigation-inner" role="navigation">
+<div class="region region-navigation">
+<div class="block block-system block-menu" id="block-system-main-menu">
+<div class="block-inner">
+<div class="content">
+<ul class="menu"><li class="first leaf"><a href="#" title="">Go to Drupal.org</a></li>
+<li class="leaf"><a href="drupal6-api_drupal_6.html" title="Drupal 6 core">Drupal 6</a></li>
+<li class="leaf"><a href="/web/20160131204511/https://api.drupal.org/api/drupal/7" title="Drupal 7 core">Drupal 7</a></li>
+<li class="leaf"><a href="/web/20160131204511/https://api.drupal.org/api/drupal/8" title="Drupal 8 core">Drupal 8</a></li>
+<li class="leaf"><a href="/web/20160131204511/https://api.drupal.org/api/projects" title="">Other projects</a></li>
+<li class="last leaf"><a href="#" title="">Develop for Drupal</a></li>
+</ul> </div>
+</div>
+</div>
+</div>
+</nav>
+</div> <!-- /#nav-header -->
+<div class="clearfix" id="header">
+<div class="clearfix" id="header-screen">
+<div class="container-12 clearfix" id="header-inner">
+<div id="header-content">
+<div id="header-left">
+<div id="header-left-inner">
+<div id="site-name"><a href="/web/20160131204511/https://api.drupal.org/" title="Drupal API">Drupal API</a></div>
+</div> <!-- /#header-left-inner -->
+</div> <!-- /#header-left -->
+<div id="header-right">
+<div id="header-right-inner" role="search">
+<div class="region region-header">
+<div class="block block-search" id="block-search-form">
+<div class="block-inner">
+<div class="content">
+<form accept-charset="UTF-8" action="/web/20160131204511/https://api.drupal.org/api/drupal/includes%21module.inc/group/hooks/6" id="search-block-form" method="post"><div><div class="container-inline">
+<h2 class="element-invisible">Search form</h2>
+<div class="form-item form-type-textfield form-item-search-block-form">
+<label class="element-invisible" for="edit-search-block-form--2">Search </label>
+<input class="form-text" id="edit-search-block-form--2" maxlength="128" name="search_block_form" placeholder="Search …" size="15" type="text" value=""/>
+</div>
+<div class="form-actions form-wrapper" id="edit-actions"><input class="form-submit" id="edit-submit--2" name="submit" src="/web/20160131204511im_/https://api.drupal.org/sites/all/themes/bluecheese/images/icon-w-search.svg" type="image" value="Search"/></div><input name="form_build_id" type="hidden" value="form-bA9EK5jAwntDBfxCN6keduONLuJyf-yRS5C9ZFyBiGQ"/>
+<input name="form_id" type="hidden" value="search_block_form"/>
+</div>
+</div></form> </div>
+</div>
+</div>
+</div>
+</div> <!-- /#header-right-inner -->
+</div> <!-- /#header-right -->
+</div> <!-- /#header-content -->
+<div id="nav-masthead" role="navigation">
+<ul><li class="account first last"><a href="/web/20160131204511/https://api.drupal.org/user?destination=api/drupal/includes%21module.inc/group/hooks/6">Log in / Register</a></li>
+</ul> </div> <!-- /#nav-masthead -->
+</div> <!-- /#header-inner -->
+</div>
+</div> <!-- /#header -->
+<div class="container-12 clearfix" id="page">
+<div id="page-inner">
+<div id="page-heading">
+<div class="clearfix" id="page-title-tools" role="navigation">
+<div class="page-title-wrapper">
+<div class="h2" id="page-title"></div>
+</div>
+<div id="page-tools"></div>
+</div> <!-- /#page-title-tools -->
+<h2 class="element-invisible">You are here</h2><div class="breadcrumb"><a href="drupal6-api_drupal_6.html">Drupal 6</a> » <a href="/web/20160131204511/https://api.drupal.org/api/drupal/includes%21module.inc/6">module.inc</a></div>
+<h1 id="page-subtitle">Hooks</h1>
+</div> <!-- /#page-heading -->
+<div id="sidebar-first" role="complementary">
+<div id="sidebar-first-region">
+</div> <!-- /#column-right-region-first -->
+</div> <!-- /#column-right-first -->
+<div id="main" role="main">
+<div class="clearfix" id="content">
+<div class="clearfix" id="content-inner"> <div class="region region-content">
+<div class="block block-system" id="block-system-main">
+<div class="block-inner">
+<div class="content">
+<ol id="api-alternatives"><li><a href="/web/20160131204511/https://api.drupal.org/api/drupal/core%21core.api.php/group/hooks/8">8 core/core.api.php</a> hooks</li><li><a href="/web/20160131204511/https://api.drupal.org/api/drupal/includes%21module.inc/group/hooks/4.6">4.6 includes/module.inc</a> hooks</li><li><a href="/web/20160131204511/https://api.drupal.org/api/drupal/includes%21module.inc/group/hooks/4.7">4.7 includes/module.inc</a> hooks</li><li><a href="/web/20160131204511/https://api.drupal.org/api/drupal/includes%21module.inc/group/hooks/5">5 includes/module.inc</a> hooks</li><li><a class="active" href="drupal6-api_drupal_includes_module.inc_group_hooks_6.html">6 includes/module.inc</a> hooks</li><li><a href="/web/20160131204511/https://api.drupal.org/api/drupal/includes%21module.inc/group/hooks/7">7 includes/module.inc</a> hooks</li></ol>
+<p>Allow modules to interact with the Drupal core.</p>
+<p>Drupal's module system is based on the concept of "hooks". A hook is a PHP
+function that is named foo_bar(), where "foo" is the name of the module
+(whose filename is thus foo.module) and "bar" is the name of the hook. Each
+hook has a defined set of parameters and a specified result type.</p>
+<p>To extend Drupal, a module need simply implement a hook. When Drupal wishes
+to allow intervention from modules, it determines which modules implement a
+hook and calls that hook in all enabled modules that implement it.</p>
+<p>The available hooks to implement are explained here in the Hooks section of
+the developer documentation. The string "hook" is used as a placeholder for
+the module name in the hook definitions. For example, if the module file is
+called example.module, then <a class="local" href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_help/6" title="Provide online user help.">hook_help</a>() as implemented by that module would
+be defined as example_help().</p>
+<h3>File</h3>
+<p class="api-defined">
+<dl>
+<dt>includes/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/includes%21module.inc/6">module.inc</a>, line 379</dt>
+<dd>API for loading and interacting with Drupal modules.</dd>
+</dl>
+</p>
+<h3>Functions</h3><div class="view view-api-references view-id-api_references view-display-id-block_items_in_group view-dom-id-55f93e9d7172a4fde7f8a8b0460f00e3">
+<div class="view-content">
+<table class="views-table cols-3">
+<thead>
+<tr>
+<th class="views-field views-field-title active" scope="col">
+<a class="active" href="/web/20160131204511/https://api.drupal.org/api/drupal/includes%21module.inc/group/hooks/6?order=title&amp;sort=desc" title="sort by Name">Name<img alt="sort descending" height="13" src="https://web.archive.org/web/20160131204511im_/https://api.drupal.org/misc/arrow-desc.png" title="sort descending" width="13"/></a> </th>
+<th class="views-field views-field-file-name" scope="col">
+<a class="active" href="/web/20160131204511/https://api.drupal.org/api/drupal/includes%21module.inc/group/hooks/6?order=file_name&amp;sort=asc" title="sort by Location">Location</a> </th>
+<th class="views-field views-field-summary" scope="col">
+            Description          </th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd views-row-first">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/custom_url_rewrite_inbound/6">custom_url_rewrite_inbound</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            custom_url_rewrite_inbound is not a hook, it's a function you can add to
+settings.php to alter incoming requests so they map to a Drupal path.
+This function is called before modules are loaded and
+the menu system is initialized and it changes…          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/custom_url_rewrite_outbound/6">custom_url_rewrite_outbound</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            custom_url_rewrite_outbound is not a hook, it's a function you can add to
+settings.php to alter all links generated by Drupal. This function is called from <a class="local" href="/web/20160131204511/https://api.drupal.org/api/drupal/includes%21common.inc/function/url/6" title="Generates an internal or external URL.">url</a>().
+This function is called very frequently (100+ times per page) so performance…          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21node.php/function/hook_access/6">hook_access</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21node.php/6">node.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Define access restrictions.          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_actions_delete/6">hook_actions_delete</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Execute code after an action is deleted.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_action_info/6">hook_action_info</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Declare information about one or more Drupal actions.          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_action_info_alter/6">hook_action_info_alter</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Alter the actions declared by another module.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_block/6">hook_block</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Declare a block or set of blocks.          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_boot/6">hook_boot</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Perform setup tasks. See also, hook_init.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_comment/6">hook_comment</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Respond to comment actions.          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_cron/6">hook_cron</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Perform periodic actions.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_db_rewrite_sql/6">hook_db_rewrite_sql</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Rewrite database queries, usually for access control.          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21node.php/function/hook_delete/6">hook_delete</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21node.php/6">node.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Respond to node deletion.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21install.php/function/hook_disable/6">hook_disable</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21install.php/6">install.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Perform necessary actions before module is disabled.          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_elements/6">hook_elements</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Allows modules to declare their own Forms API element types and specify their
+default values.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21install.php/function/hook_enable/6">hook_enable</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21install.php/6">install.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Perform necessary actions after module is enabled.          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_exit/6">hook_exit</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Perform cleanup tasks.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_file_download/6">hook_file_download</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Control access to private file downloads and specify HTTP headers.          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_filter/6">hook_filter</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Define content filters.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_filter_tips/6">hook_filter_tips</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Provide tips for using filters.          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_flush_caches/6">hook_flush_caches</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Add a list of cache tables to be cleared.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_footer/6">hook_footer</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Insert closing HTML.          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21node.php/function/hook_form/6">hook_form</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21node.php/6">node.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Display a node editing form.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_forms/6">hook_forms</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Map form_ids to builder functions.          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_form_alter/6">hook_form_alter</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Perform alterations before a form is rendered.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_form_FORM_ID_alter/6">hook_form_FORM_ID_alter</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Provide a form-specific alteration instead of the global <a class="local" href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_form_alter/6" title="Perform alterations before a form is rendered.">hook_form_alter</a>().          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_help/6">hook_help</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Provide online user help.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_hook_info/6">hook_hook_info</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Expose a list of triggers (events) that users can assign actions to.          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_init/6">hook_init</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Perform setup tasks. See also, hook_boot.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21node.php/function/hook_insert/6">hook_insert</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21node.php/6">node.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Respond to node insertion.          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21install.php/function/hook_install/6">hook_install</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21install.php/6">install.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Install the current version of the database schema, and any other setup tasks.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_link/6">hook_link</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Define internal Drupal links.          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_link_alter/6">hook_link_alter</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Perform alterations before links on a node or comment are rendered.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21node.php/function/hook_load/6">hook_load</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21node.php/6">node.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Load node-type-specific information.          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_locale/6">hook_locale</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Allows modules to define their own text groups that can be translated.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_mail/6">hook_mail</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Prepare a message based on parameters; called from <a class="local" href="/web/20160131204511/https://api.drupal.org/api/drupal/includes%21mail.inc/function/drupal_mail/6" title="Compose and optionally send an e-mail message.">drupal_mail</a>().          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_mail_alter/6">hook_mail_alter</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Alter any aspect of email sent by Drupal. You can use this hook to add a
+common site footer to all outgoing email, add extra header fields, and/or
+modify the email in any way. HTML-izing the outgoing email is one possibility.
+See also <a class="local" href="/web/20160131204511/https://api.drupal.org/api/drupal/includes%21mail.inc/function/drupal_mail/6" title="Compose and optionally send an e-mail message.">drupal_mail</a>().          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_menu/6">hook_menu</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Define menu items and page callbacks.          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_menu_alter/6">hook_menu_alter</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Alter the data being saved to the {menu_router} table after hook_menu is invoked.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_menu_link_alter/6">hook_menu_link_alter</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Alter the data being saved to the {menu_links} table by <a class="local" href="/web/20160131204511/https://api.drupal.org/api/drupal/includes%21menu.inc/function/menu_link_save/6" title="Save a menu link.">menu_link_save</a>().          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_nodeapi/6">hook_nodeapi</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Act on nodes defined by other modules.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_node_access_records/6">hook_node_access_records</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Set permissions for a node to be written to the database.          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_node_grants/6">hook_node_grants</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Inform the node access system what permissions the user has.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21node.php/function/hook_node_info/6">hook_node_info</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21node.php/6">node.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Define module-provided node types.          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_node_operations/6">hook_node_operations</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Add mass node operations.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21node.php/function/hook_node_type/6">hook_node_type</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21node.php/6">node.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Act on node type changes.          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_openid/6">hook_openid</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Allow modules to modify the OpenID request parameters.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_perm/6">hook_perm</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Define user permissions.          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_ping/6">hook_ping</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Ping another server.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21node.php/function/hook_prepare/6">hook_prepare</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21node.php/6">node.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            This is a hook used by node modules. It is called after load but before the
+node is shown on the add/edit form.          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_preprocess/6">hook_preprocess</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Preprocess theme variables for template files.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_preprocess_HOOK/6">hook_preprocess_HOOK</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Preprocess theme variables for a specific theme hook.          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_profile_alter/6">hook_profile_alter</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Alter profile items before they are rendered.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21install.php/function/hook_requirements/6">hook_requirements</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21install.php/6">install.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Check installation requirements and do status reporting.          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21install.php/function/hook_schema/6">hook_schema</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21install.php/6">install.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Define the current version of the database schema.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_schema_alter/6">hook_schema_alter</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Performs alterations to existing database schemas.          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_search/6">hook_search</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Define a custom search routine.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_search_page/6">hook_search_page</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Override the rendering of search results.          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_search_preprocess/6">hook_search_preprocess</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Preprocess text for the search index.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_system_info_alter/6">hook_system_info_alter</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Alter the information parsed from module and theme .info files          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_taxonomy/6">hook_taxonomy</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Act on taxonomy changes.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_term_path/6">hook_term_path</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Allows modules to provide an alternative path for the terms it manages.          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_theme/6">hook_theme</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Register a module (or theme's) theme implementations.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_theme_registry_alter/6">hook_theme_registry_alter</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Alter the theme registry information returned from <a class="local" href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_theme/6" title="Register a module (or theme's) theme implementations.">hook_theme</a>().          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_translated_menu_link_alter/6">hook_translated_menu_link_alter</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Alter a menu link after it's translated, but before it's rendered.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_translation_link_alter/6">hook_translation_link_alter</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Perform alterations on translation links.          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21install.php/function/hook_uninstall/6">hook_uninstall</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21install.php/6">install.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Remove any information that the module sets.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21node.php/function/hook_update/6">hook_update</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21node.php/6">node.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Respond to node updating.          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_update_index/6">hook_update_index</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Update Drupal's full-text index for this module.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21install.php/function/hook_update_last_removed/6">hook_update_last_removed</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21install.php/6">install.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Return a number which is no longer available as <a class="local" href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21install.php/function/hook_update_N/6" title="Perform a single update.">hook_update_N</a>().          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21install.php/function/hook_update_N/6">hook_update_N</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21install.php/6">install.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Perform a single update.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_update_projects_alter/6">hook_update_projects_alter</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Alter the list of projects before fetching data and comparing versions.          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_update_status_alter/6">hook_update_status_alter</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Alter the information about available updates for projects.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_user/6">hook_user</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Act on user account actions.          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_user_operations/6">hook_user_operations</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Add mass user operations.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21node.php/function/hook_validate/6">hook_validate</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21node.php/6">node.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Verify a node editing form.          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21node.php/function/hook_view/6">hook_view</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21node.php/6">node.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Display a node.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_watchdog/6">hook_watchdog</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Log an event message          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/hook_xmlrpc/6">hook_xmlrpc</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Register XML-RPC callbacks.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/includes%21module.inc/function/module_hook/6">module_hook</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/includes%21module.inc/6">module.inc</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Determine whether a module implements a hook.          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/includes%21module.inc/function/module_implements/6">module_implements</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/includes%21module.inc/6">module.inc</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Determine which modules are implementing a hook.          </td>
+</tr>
+<tr class="odd">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/includes%21module.inc/function/module_invoke/6">module_invoke</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/includes%21module.inc/6">module.inc</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Invoke a hook in a particular module.          </td>
+</tr>
+<tr class="even">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/includes%21module.inc/function/module_invoke_all/6">module_invoke_all</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            includes/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/includes%21module.inc/6">module.inc</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Invoke a hook in all enabled modules that implement it.          </td>
+</tr>
+<tr class="odd views-row-last">
+<td class="views-field views-field-title active" data-th="Name">
+<a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/function/page_cache_fastpath/6">page_cache_fastpath</a> </td>
+<td class="views-field views-field-file-name" data-th="Location">
+            developer/<wbr/>hooks/<wbr/><a href="/web/20160131204511/https://api.drupal.org/api/drupal/developer%21hooks%21core.php/6">core.php</a> </td>
+<td class="views-field views-field-summary" data-th="Description">
+            Outputs a cached page.          </td>
+</tr>
+</tbody>
+</table>
+</div>
+</div><section class="comments comment-wrapper">
+<h2 class="title">Comments</h2>
+<a id="comment-2048"></a>
+<div class="comment clearfix">
+<h3><a class="permalink" href="/web/20160131204511/https://api.drupal.org/comment/2048#comment-2048" rel="bookmark">Controlling and Understanding the Module System</a></h3>
+<div class="submitted">
+<span class="username">Jztinfinity</span> commented <time datetime="2010-05-21T16:02:35+00:00" pubdate="">May 21, 2010 at 4:02pm</time> </div>
+<div class="content">
+<div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even"><p>One of the biggest challenges in my experience with Drupal development has been understanding what module does what and which modules (and more generally) what functions are at work when Drupal does a particular thing. That is why the module_hook and module_implements are so vital.</p>
+<p>Just a tip, if you have a bug and you know the general process of scripts it goes through, find all the hooks that are invoked before the bug occurs and then check out module_implements for each of those hooks, so you at least know where to look to figure out what's wrong.</p>
+<p>A warning, the format of the function name is the key to the hook, if it's not precisely correct the hook won't work, moreover, if a part of the hook's name is misplaced bugs will occur. "some_module_theme" does dramatically different things from "theme_some_module" (which probably will do nothing)</p>
+<p>One more warning to the new developer trying to figure these things out: most of the functions listed here are not real functions used in Drupal but rather the abstraction of Drupal processes to be used for guidelines. Just so you don't try to edit the code hook_taxonomy and expect and a result.</p>
+</div></div></div> </div>
+<ul class="links inline"><li class="comment_forbidden first last"><span><a href="/web/20160131204511/https://api.drupal.org/user/login?destination=node/14290%23comment-form">Log in</a> or <a href="/web/20160131204511/https://api.drupal.org/user/register?destination=node/14290%23comment-form">register</a> to post comments</span></li>
+</ul></div>
+</section>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div> <!-- /#content -->
+</div> <!-- /#column-left -->
+<div id="aside" role="complementary">
+<div id="aside-region">
+<div class="region region-sidebar-second">
+<div class="block block-api" id="search">
+<div class="block-inner">
+<h2>Search Drupal 6</h2>
+<div class="content">
+<form accept-charset="UTF-8" action="/web/20160131204511/https://api.drupal.org/api/drupal/includes%21module.inc/group/hooks/6" class="api-search-form" id="api-search-form" method="post"><div><div class="form-item form-type-textfield form-item-search">
+<label for="edit-search">Function, file, or topic <span class="form-required" title="This field is required.">*</span></label>
+<input class="api-search-keywords form-text required form-autocomplete" id="edit-search" maxlength="128" name="search" size="60" type="text" value=""/><input class="autocomplete" disabled="disabled" id="edit-search-autocomplete" type="hidden" value="https://api.drupal.org/?q=api/search/autocomplete/19"/>
+<div class="description">Partial match search is supported</div>
+</div>
+<input class="form-submit" id="edit-submit" name="op" type="submit" value="Search"/><input name="form_build_id" type="hidden" value="form-UdlmhTmjIIMxDUh8-96AXG5Vr0DtbvQ5UMv25lthkoo"/>
+<input name="form_id" type="hidden" value="api_search_form"/>
+</div></form> </div>
+</div>
+</div>
+<div class="block block-api" id="block-api-navigation">
+<div class="block-inner">
+<h2>API Navigation</h2>
+<div class="content">
+<div class="item-list"><ul><li class="first"><a href="drupal6-api_drupal_6.html">Drupal 6</a></li>
+<li><a href="drupal6-api_drupal_groups_6.html">Topics</a></li>
+<li><a href="drupal6-api_drupal_classes_6.html">Classes</a></li>
+<li><a href="drupal6-api_drupal_functions_6.html">Functions</a></li>
+<li><a href="drupal6-api_drupal_files_6.html">Files</a></li>
+<li><a href="drupal6-api_drupal_constants_6.html">Constants</a></li>
+<li class="last"><a href="drupal6-api_drupal_globals_6.html">Globals</a></li>
+</ul></div> </div>
+</div>
+</div>
+</div>
+</div> <!-- /#column-right-region -->
+</div> <!-- /#column-right -->
+</div> <!-- /#page-inner -->
+</div> <!-- /#page -->
+<div id="footer" role="contentinfo">
+<div class="container-12 clearfix" id="footer-inner">
+<div id="footer-region">
+<div class="clearfix" id="footer-region-inner">
+<div class="region region-footer">
+<div class="doormat clearfix"><h4 class="element-invisible">News Items</h4><ul class="drupal-news"><li class="0 first"><a href="#">Drupal News</a></li>
+<li class="1"><a href="#" title="News from Drupal community members">Planet Drupal</a></li>
+<li class="2"><a href="#" title="News from association.drupal.org">Association News</a></li>
+<li class="3"><a href="#" title="Drupal on social media">Social Media Directory</a></li>
+<li class="4"><a href="#" title="Advisories from the security team">Security Announcements</a></li>
+<li class="5 last"><a href="#" title="Drupal Jobs">Jobs</a></li>
+</ul><h4 class="element-invisible">Our Community</h4><ul class="community"><li class="0 first"><a href="#">Community</a></li>
+<li class="1"><a href="#" title="Learn how to contribute to the Drupal project">Getting Involved</a></li>
+<li class="2"><span><a href="#" title="People and organizations offering Drupal services">Services</a>, <a href="#" title="People and organizations offering Drupal training">Training</a> &amp; <a href="#" title="Organizations offering Drupal hosting">Hosting</a></span></li>
+<li class="3"><a href="#" title="groups.drupal.org">Groups &amp; Meetups</a></li>
+<li class="4"><a href="#" title="Upcoming and past DrupalCons">DrupalCon</a></li>
+<li class="5 last"><a href="#" title="Drupal Code of Conduct">Code of Conduct</a></li>
+</ul><h4 class="element-invisible">Online Documentation</h4><ul class="get-started"><li class="0 first"><a href="#">Get Started</a></li>
+<li class="1"><a href="#" title="Guidebooks and documentation for working with Drupal">Documentation Home</a></li>
+<li class="2"><a href="#" title="Guide for installing Drupal">Installation Guide</a></li>
+<li class="3"><a href="#" title="Guide for building and extending Drupal sites">Site Building Guide</a></li>
+<li class="4"><a href="#" title="Drupal support options">Support</a></li>
+<li class="5 last"><a href="#" title="Drupal API Reference">api.drupal.org</a></li>
+</ul><h4 class="element-invisible">Drupal Code Base</h4><ul class="download-extend"><li class="0 first"><a href="#">Download &amp; Extend</a></li>
+<li class="1"><a href="#" title="Download the latest version of the Drupal software">Drupal Core</a></li>
+<li class="2"><a href="#" title="Download add-on features and functionality">Modules</a></li>
+<li class="3"><a href="#" title="Download pre-designed styles for Drupal">Themes</a></li>
+<li class="4 last"><a href="#" title="Download a pre-packaged Drupal site">Distributions</a></li>
+</ul><h4 class="element-invisible">Governance of Community</h4><ul class="about"><li class="0 first"><a href="#">About</a></li>
+<li class="1"><a href="#" title="Our committment to accessibility">Web accessibility</a></li>
+<li class="2"><a href="#" title="About the Drupal Association">The Drupal Association</a></li>
+<li class="3"><a href="#" title="About Drupal.org">About Drupal.org</a></li>
+<li class="4"><a href="#" title="Drupal.org Terms of Service">Terms of Service</a></li>
+<li class="5 last"><a href="#" title="Drupal.org Privacy Policy">Privacy Policy</a></li>
+</ul></div><div class="block block-block" id="block-block-3">
+<div class="block-inner">
+<div class="content">
+<p>All source code and documentation on this site is released under the terms of the <a href="#">GNU General Public License, version 2 and later</a>. <a href="#">Drupal</a> is a <a href="#">registered trademark</a> of <a href="#">Dries Buytaert</a>.</p>
+</div>
+</div>
+</div>
+</div>
+</div> <!-- /#footer-region-inner -->
+</div> <!-- /#footer-region -->
+</div> <!-- /#footer-inner -->
+</div> <!-- /#footer -->
+<script src="assets/js/consolidated.js"></script>
+</body>
+</html>
+<!--
+     FILE ARCHIVED ON 20:45:11 Jan 31, 2016 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 15:13:37 Jan 15, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+-->
+<!--
+playback timings (ms):
+  captures_list: 0.911
+  exclusion.robots: 0.072
+  exclusion.robots.policy: 0.055
+  esindex: 0.014
+  cdx.remote: 76.139
+  LoadShardBlock: 487.48 (3)
+  PetaboxLoader3.resolve: 493.571 (4)
+  PetaboxLoader3.datanode: 252.295 (4)
+  load_resource: 445.448
+-->
